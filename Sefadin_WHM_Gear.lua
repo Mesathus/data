@@ -27,6 +27,8 @@ function user_setup()
     state.CastingMode:options('Normal', 'Resistant')
     state.IdleMode:options('Normal', 'PDT')
 	state.CursnaMode = M{'AoE', 'ST'}
+	
+	info.banish = S{"Banish", "Banish II", "Banish III", "Banish IV", "Banishga", "Banishga II"}
 
 	send_command('bind !p input /item Panacea <me>')  --Alt + P
 	
@@ -48,7 +50,7 @@ function init_gear_sets()
 
     -- Fast cast sets for spells
     sets.precast.FC = {ammo="Sapience orb",																		-- 2
-        head="Ebers Cap +2",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Malignance Earring",		-- 10, 4, 1, 4
+        head="Ebers Cap +3",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Malignance Earring",		-- 10, 4, 1, 4
         body="Pinga tunic +1",hands="Volte gloves",ring1="Defending Ring",ring2="Kishar Ring",					-- 15, 6, 0, 4
         back="Fi follet cape +1",waist="Embla sash",legs="Pinga pants +1",feet="Regal pumps +1"}				-- 10, 5, 13, 5~7
 		-- 79~81 FC   Pinga legs/Ebers +3 swap to DRing
@@ -57,7 +59,7 @@ function init_gear_sets()
 
     sets.precast.FC.Stoneskin = set_combine(sets.precast.FC['Enhancing Magic'], {})
 
-    sets.precast.FC['Healing Magic'] = set_combine(sets.precast.FC, {legs="Ebers Pantaloons +2"})
+    sets.precast.FC['Healing Magic'] = set_combine(sets.precast.FC, {legs="Ebers Pantaloons +3"})
 
     sets.precast.FC.StatusRemoval = sets.precast.FC['Healing Magic']
 	
@@ -69,7 +71,9 @@ function init_gear_sets()
     -- CureMelee spell map should default back to Healing Magic.
     
     -- Precast sets to enhance JAs
-    sets.precast.JA.Benediction = {body="Piety bliaut +1"}
+    sets.precast.JA.Benediction = {body="Piety bliaut +3"}
+	sets.precast.JA['Devotion'] = {head="Piety Cap +3"}
+	
 
     -- Waltz set (chr and vit)
     sets.precast.Waltz = {
@@ -103,7 +107,7 @@ function init_gear_sets()
     -- Midcast Sets
     
     sets.midcast.FastRecast = {ammo="Sapience orb",																-- 2
-        head="Ebers Cap +2",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Malignance Earring",		-- 10, 4, 1, 4
+        head="Ebers Cap +3",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Malignance Earring",		-- 10, 4, 1, 4
         body="Pinga tunic +1",hands="Volte gloves",ring1="Defending Ring",ring2="Kishar Ring",					-- 15, 6, 0, 4
         back="Fi follet cape +1",waist="Embla sash",legs="Pinga pants +1",feet="Regal pumps +1"}				-- 10, 5, 13, 5~7
 		-- 79~81 FC   Pinga legs/Ebers +3 swap to DRing
@@ -114,18 +118,18 @@ function init_gear_sets()
 
     sets.midcast.CureSolace = {main="Grioavolr",sub="Enki strap",
         head="Kaykaus mitra +1",neck="Incanter's torque",ear1="Glorious earring",ear2="Regal earring",
-        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Stikini ring +1", ring2="Stikini ring +1",
-        back="Moonlight cape",waist ="Luminary sash", legs="Kaykaus tights +1",feet="Kaykaus boots +1"}
+        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Murky ring", ring2="Defending ring",
+        back="Moonlight cape",waist ="Luminary sash", legs="Ebers Pantaloons +3",feet="Kaykaus boots +1"}
 		--Emp legs
     sets.midcast.Cure = {main="Grioavolr",sub="Enki strap",
         head="Kaykaus mitra +1",neck="Incanter's torque",ear1="Glorious earring",ear2="Regal earring",
-        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Stikini ring +1", ring2="Stikini ring +1",
-        back="Moonlight cape",waist ="Luminary sash", legs="Kaykaus tights +1",feet="Kaykaus boots +1"}
+        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Murky ring", ring2="Defending ring",
+        back="Moonlight cape",waist ="Luminary sash", legs="Ebers Pantaloons +3",feet="Kaykaus boots +1"}
 
     sets.midcast.Curaga = {main="Grioavolr",sub="Enki strap",
         head="Kaykaus mitra +1",neck="Incanter's torque",ear1="Glorious earring",ear2="Regal earring",
-        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Stikini ring +1", ring2="Stikini ring +1",
-        back="Moonlight cape",waist ="Luminary sash", legs="Ebers pantaloons +2",feet="Kaykaus boots +1"}
+        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Murky ring", ring2="Defending ring",
+        back="Moonlight cape",waist ="Luminary sash", legs="Ebers Pantaloons +3",feet="Kaykaus boots +1"}
 
     sets.midcast.CureMelee = {ammo="Incantor Stone",
         head="Kaykaus mitra +1",neck="Incanter's torque",ear1="Glorious earring",ear2="Regal earring",
@@ -133,8 +137,8 @@ function init_gear_sets()
         back="moonlight cape",waist ="Luminary sash", legs="Kaykaus tights +1",feet="Kaykaus boots +1"}
 
     sets.midcast.Cursna = {
-        head="Ebers Cap +2",neck="Debilis Medallion",
-        body="Ebers Bliaut +2",hands="Fanatic gloves",ring1="Stikini ring +1", ring2="Menelaus's ring",
+        head="Ebers Cap +3",neck="Debilis Medallion",
+        body="Ebers bliaut +3",hands="Fanatic gloves",ring1="Stikini ring +1", ring2="Menelaus's ring",
         back="Mending Cape",waist="Goading Belt",legs="Theophany pantaloons +2",feet=gear.FeetCurse}
 		--
 		
@@ -144,7 +148,7 @@ function init_gear_sets()
 
 
     sets.midcast.StatusRemoval = {main="Yagrush",sub="Genbu's Shield",
-        head="Ebers Cap +2",legs="Ebers Pantaloons +2"}
+        head="Ebers Cap +3",legs="Ebers Pantaloons +3"}
 		
 	sets.midcast['Erase'] = set_combine(sets.midcast.StatusRemoval, {neck="Cleric's torque +2"})
 
@@ -158,17 +162,17 @@ function init_gear_sets()
 
     sets.midcast.Stoneskin = {
         neck="Stone Gorget",ring1="Defending Ring",ring2="Gelatinous ring +1",
-        waist="Siegel Sash",legs="Ebers pantaloons +2",feet="Ebers duckbills +2"}
+        waist="Siegel Sash",legs="Ebers Pantaloons +3",feet="Ebers Duckbills +3"}
 
-    sets.midcast.Auspice = set_combine(sets.midcast['Enhancing Magic'], {feet="Ebers Duckbills +2"})
+    sets.midcast.Auspice = set_combine(sets.midcast['Enhancing Magic'], {feet="Ebers Duckbills +3"})
 
     sets.midcast.BarElement = {main="Beneficus",sub="Genbu's Shield",
-        head="Ebers Cap +2",neck="Incanter's Torque",
-        body="Ebers bliaut +2",hands="Ebers Mitts +2",
-        back="Mending Cape",waist="Olympus Sash",legs="Piety Pantaloons +1",feet="Ebers Duckbills +2"}
+        head="Ebers Cap +3",neck="Incanter's Torque",
+        body="Ebers bliaut +3",hands="Ebers Mitts +3",
+        back="Mending Cape",waist="Olympus Sash",legs="Piety Pantaloons +3",feet="Ebers Duckbills +3"}
 
     sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main="Bolelabunga", 
-		body="Piety bliaut +1",hands="Ebers mitts +2",
+		body="Piety bliaut +3",hands="Ebers Mitts +3",
 		legs="Theophany pantaloons +2",feet="Theophany duckbills +2"})
 
 	sets.midcast.SIRD = {ammo="Staunch tathlum +1",         													--11
@@ -179,7 +183,7 @@ function init_gear_sets()
 		
 	sets.midcast['Aquaveil'] = set_combine(sets.midcast.SIRD, {main="Vadose rod", sub="Genmei shield"})
 
-    sets.midcast.Protectra = set_combine(sets.midcast['Enhancing Magic'], {ring1="Sheltered Ring",feet="Piety Duckbills +1"})
+    sets.midcast.Protectra = set_combine(sets.midcast['Enhancing Magic'], {ring1="Sheltered Ring",feet="Piety Duckbills +3"})
 
     sets.midcast.Shellra = sets.midcast.Protectra
 	
@@ -189,11 +193,13 @@ function init_gear_sets()
         neck="Sibyl scarf",ear1="Regal Earring",ear2="Malignance Earring",
         body="Cohort Cloak +1",hands="Bunzi's Gloves",ring1="Freke ring",ring2="Metamorph Ring +1",
         back="Aurist's Cape +1",waist="Luminary Sash",legs="Bunzi's pants",feet="Bunzi's sabots"}
+		
+	sets.midcast.Banish = set_combine(sets.midcast['Divine Magic'], {head="Ipoca Beret", body="", hands="Piety Mitts +3"})
 
     sets.midcast['Dark Magic'] = {main="Bunzi's rod", sub="Ammurapi Shield",
         head="Nahtirah Hat",neck="Erra pendant",ear1="Regal Earring",ear2="Malignance Earring",
         body="Vanir Cotehardie",hands="Yaoyotl Gloves",ring1="Stikini Ring +1",ring2="Stikini Ring +1",
-        back="Refraction Cape",waist="Demonry Sash",legs="Bokwus Slops",feet="Piety Duckbills +1"}
+        back="Refraction Cape",waist="Demonry Sash",legs="Bokwus Slops",feet="Piety Duckbills +3"}
 
     -- Custom spell classes
     sets.midcast.MndEnfeebles = {main="Daybreak", sub="Ammurapi shield",ammo="Pemphredo tathlum",
@@ -211,21 +217,21 @@ function init_gear_sets()
     
     -- Resting sets
     sets.resting = {main=gear.Staff.HMP, 
-        body="Ebers bliaut +2",hands="Volte gloves",
+        body="Ebers bliaut +3",hands="Volte gloves",
         waist="Carrier's sash",legs="Volte brais"}
     
 
     -- Idle sets (default idle set not needed since the other three are defined, but leaving for testing purposes)
     sets.idle = {main="Daybreak", sub="Genmei Shield",ammo="Homiliary",											--0, 10, 0
         head="Befouled crown",neck="Loricate torque +1",ear1="Etiolation Earring",ear2="Eabani Earring",		--0, 6, 0, 0
-        body="Ebers bliaut +2",hands="Volte gloves",ring1="Murky Ring",ring2="Defending Ring",					--0, 0, 10, 10
+        body="Ebers bliaut +3",hands="Volte gloves",ring1="Murky Ring",ring2="Defending Ring",					--0, 0, 10, 10
         back="Moonlight Cape",waist="Carrier's sash",legs="Volte brais",feet="Herald's Gaiters"}				--6, 0, 0, 0
 		-- 42% PDT
 
     sets.idle.PDT = {main="Daybreak", sub="Genmei Shield",ammo="Homiliary",										--0, 10, 0
         head="Nyame helm",neck="Warder's charm +1",ear1="Etiolation Earring",ear2="Eabani Earring",				--7, 0, 0, 0
-        body="Ebers bliaut +2",hands="Ebers mitts +2",ring1="Fortified Ring",ring2="Defending Ring",			--0, 10, 0, 10
-        back="Moonlight Cape",waist="Carrier's sash",legs="Ebers pantaloons +2",feet="Nyame sollerets"}			--6, 0, 12, 7
+        body="Ebers bliaut +3",hands="Ebers Mitts +3",ring1="Fortified Ring",ring2="Defending Ring",			--0, 10, 0, 10
+        back="Moonlight Cape",waist="Carrier's sash",legs="Ebers Pantaloons +3",feet="Nyame sollerets"}			--6, 0, 12, 7
 		-- 62% PDT
 
     sets.idle.Town = {main="Daybreak", sub="Genmei Shield",ammo="Homiliary",									--0, 10, 0
@@ -241,15 +247,9 @@ function init_gear_sets()
     
     -- Defense sets
 
-    sets.defense.PDT = {main=gear.Staff.PDT,sub="Achaq Grip",
-        head="Gendewitha Caubeen",neck="Twilight Torque",
-        body="Gendewitha Bliaut",hands="Gendewitha Gages",ring1="Defending Ring",ring2=gear.DarkRing.physical,
-        back="Umbra Cape",legs="Gendewitha Spats",feet="Gendewitha Galoshes"}
+    sets.defense.PDT = sets.idle.PDT
 
-    sets.defense.MDT = {main=gear.Staff.PDT,sub="Achaq Grip",
-        head="Nahtirah Hat",neck="Twilight Torque",
-        body="Vanir Cotehardie",hands="Yaoyotl Gloves",ring1="Defending Ring",ring2="Shadow Ring",
-        back="Tuilha Cape",legs="Bokwus Slops",feet="Gendewitha Galoshes"}
+    sets.defense.MDT = sets.idle.PDT
 
     sets.Kiting = {feet="Herald's Gaiters"}
 
@@ -275,7 +275,7 @@ function init_gear_sets()
 
 
     -- Buff sets: Gear that needs to be worn to actively enhance a current player buff.
-    sets.buff['Divine Caress'] = {hands="Ebers Mitts +2",back="Mending Cape"}
+    sets.buff['Divine Caress'] = {hands="Ebers Mitts +3",back="Mending Cape"}
 	sets.buff['Weather'] = {waist="Hachirin-no-obi"}
 end
 
@@ -315,6 +315,10 @@ function job_post_midcast(spell, action, spellMap, eventArgs)
 			end
 		end
 	end
+	if info.banish:contains(spell.name) then
+		equip(sets.midcast.Banish)
+	end
+	
 end
 
 -------------------------------------------------------------------------------------------------------------------

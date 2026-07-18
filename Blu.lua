@@ -446,10 +446,10 @@ function init_gear_sets()
 		-- 1240 power target  ~100mnd/vit base     																					--50%				--230				--105
 		-- 10% DT
 
-    sets.midcast['Blue Magic'].SkillBasedBuff = {ammo="Mavi Tathlum",
-        head="Luhlaza Keffiyeh +3",neck="Mirage Stole +2",ear2="Hashishin earring +1",
-        body="Assimilator's Jubbah +4",ring1="Stikini Ring +1",ring2="Stikini Ring +1",
-        back="Cornflower Cape",legs="Hashishin Tayt +3",feet="Luhlaza Charuqs +3"}
+    sets.midcast['Blue Magic'].SkillBasedBuff = {--ammo="Mavi Tathlum",
+        head="Luhlaza Keffiyeh +3",neck="Mirage Stole +2",ear2="Hashishin earring +1",		--17, 20, 11
+        body="Assimilator's Jubbah +4",ring1="Stikini Ring +1",ring2="Stikini Ring +1",		--25, 8, 8
+        back="Cornflower Cape",legs="Hashishin Tayt +3",feet="Luhlaza Charuqs +3"}			--15, 33, 12
 
     sets.midcast['Blue Magic'].Buff = {}
 	

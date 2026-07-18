@@ -104,8 +104,8 @@ function init_gear_sets()
         Ear1="Cryptic Earring", --4
         Body={name="Souveran Cuirass +1",priority=171}, --20
         Hands="Yorium Gauntlets", --12
-        Ring1="Apeile Ring", --5~9
-        Ring2="Apeile Ring +1", --5~9
+        Ring1="Apeile Ring +1", --5~9
+        Ring2="Apeile Ring", --5~9
         back=gear.PDTCape, --10
         Waist="Creed Baudrier", --5
         Legs={name="Souveran Diechlings +1",priority=162}, --9
@@ -116,7 +116,7 @@ function init_gear_sets()
     sets.precast.JA['Shield Bash'] = set_combine(sets.Enmity, {ear1="Knightly earring", hands="Caballarius gauntlets +2"})    --sub="Aegis", 
     sets.precast.JA['Holy Circle'] = set_combine(sets.Enmity, {feet="Reverence leggings +4"})
     sets.precast.JA['Sentinel'] = set_combine(sets.Enmity, {feet="Caballarius leggings +2"})
-    sets.precast.JA['Cover'] = set_combine(sets.Enmity, {head="Reverence coronet +1"})
+    sets.precast.JA['Cover'] = set_combine(sets.Enmity, {head="Reverence coronet +2"})
     sets.precast.JA['Rampart'] = set_combine(sets.Enmity, {head="Caballarius coronet +2"})
     sets.precast.JA['Fealty'] = set_combine(sets.Enmity, {head="Caballarius surcoat +3"})
     sets.precast.JA['Chivalry'] = {hands="Caballarius gauntlets +2"}
@@ -165,7 +165,7 @@ function init_gear_sets()
     sets.precast.JA['Provoke'] = sets.Enmity
     --- Dancer
     sets.precast.Waltz = {}
-    sets.precast.WaltzSelf = set_combine(sets.precast.Waltz, {ring1="Asklepian Ring"})
+    sets.precast.WaltzSelf = set_combine(sets.precast.Waltz, {})
     --- Rune Fencer
      
     ------------------------------------------------------------------------------------------------
@@ -178,7 +178,7 @@ function init_gear_sets()
         Body="Sakpata's Breastplate", --10
         Hands="Sakpata's Gauntlets", --8
         Legs="Sakpata's Cuisses", --9
-        feet="Sulevia's Leggings +2",
+        feet="Sakpata's cuisses",
         neck="Fotia Gorget",
         waist="Fotia Belt",
         ear1="Moonshade Earring",
@@ -311,7 +311,7 @@ function init_gear_sets()
 		ammo="Sapience orb",		
 		head="Carmine mask +1", neck="Stone gorget", ear1="Odnowa earring +1",
 		body="Reverence surcoat +3", ring1="Defending Ring",
-		back=gear.FCCape, waist="Siegal sash", legs="Sakpata's cuisses"
+		back=gear.FCCape, waist="Siegel sash", legs="Sakpata's cuisses"
 	}
 	 
     sets.midcast.Protect = {
@@ -381,8 +381,8 @@ function init_gear_sets()
         Ear2="Odnowa Earring +1",
         Body="Souveran Cuirass +1", --20
         Hands="Yorium Gauntlets", --12 Enm
-        Ring1="Apeile Ring", --5~9 Enm
-        Ring2="Apeile Ring +1", --5~9 Enm
+        Ring1="Apeile Ring +1", --5~9 Enm
+        Ring2="Apeile Ring", --5~9 Enm
         back=gear.PDTCape, --10SIRD
         Waist="Creed Baudrier", --5 Enm
         Legs="Carmine Cuisses +1", --20SIRD Neg9Enm
@@ -451,8 +451,8 @@ function init_gear_sets()
         Ear2={name="Odnowa Earring +1",priority=110},
         Body={name="Souveran Cuirass +1",priority=171}, --20
         Hands="Yorium Gauntlets", --12
-        Ring1="Apeile Ring", --5~9
-        Ring2="Apeile Ring +1", --5~9
+        Ring1="Apeile Ring +1", --5~9
+        Ring2="Apeile Ring", --5~9
         back={gear.PDTCape,priority=60}, --10
         Waist={name="Creed Baudrier",priority=40}, --5
         Legs={name="Souveran Diechlings +1",priority=162}, --9
@@ -491,8 +491,8 @@ function init_gear_sets()
 		neck="Moonlight Necklace",
 		waist="Null belt",
 		left_ear="Sanare Earring",
-		right_ear="Chev. Earring +1",
-		left_ring="Vexer Ring +1", 	--Lunette ring / Apeile +1 with augments
+		right_ear="Chevalier's Earring +2",
+		left_ring="Apeile Ring +1", 	--Lunette ring / Apeile +1 with augments
 		right_ring="Roller's Ring",
 		back=gear.PDTCape			--back="Philidor Mantle"
 	}
@@ -597,7 +597,7 @@ function init_gear_sets()
 		waist="Null belt",
 		left_ear="Sanare Earring",
 		right_ear="Spellbreaker Earring",
-		left_ring="Vexer Ring +1",	 --Lunette ring / Apeile +1 with augments
+		left_ring="Apeile Ring +1",	 --Lunette ring / Apeile +1 with augments
 		right_ring="Roller's Ring",
 		back=gear.PDTCape			--back="Philidor Mantle",
 	}
@@ -747,11 +747,11 @@ function init_gear_sets()
         Hands="Sakpata's Gauntlets", --8
         Legs="Sakpata's Cuisses", --9
         Feet="Sakpata's Leggings", --6
-        neck="Vim Torque +1",
+        neck="Null loop",
         waist="Sailfi Belt +1",
         ear1="Telos Earring",
         ear2="Brutal Earring",
-        Ring1="Petrov Ring",
+        Ring1="Lehko Habhoka's Ring",
         Ring2="Hetairoi Ring",      
         back=gear.TPCape
     } --40 
@@ -858,7 +858,7 @@ function init_gear_sets()
     sets.buff.Doom = {ring1="Purity Ring",ring2="Eshmun's Ring",waist="Gishdubar sash"}
     sets.Warp = {ring1="Dim. Ring (Dem)",ring2="Warp Ring"}
     sets.CP = {back="Mecisto. Mantle"}
-    sets.MP = {back="Rudianos's Mantle",Ear1="Ethereal Earring",Waist="Flume Belt",Ammo="Homiliary",}
+    sets.MP = {back="Rudianos's Mantle",Waist="Flume Belt",Ammo="Homiliary",}
     sets.Weapon = {}
     sets.Neck = {Neck=""} --Locks Dynamis Neck for Rank Point Farming
 	sets.Aegis = {sub="Aegis"}

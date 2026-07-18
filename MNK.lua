@@ -147,8 +147,8 @@ function init_gear_sets()
     
 	-- STR MOD
 	sets.precast.WS["Victory Smite"]   = set_combine(sets.precast.WS, {ammo="Knobkierrie",
-		head="Blistering sallet +1", neck="Fotia Gorget", ear1="Sherida Earring", ear2="Schere Earring",		
-		body="Mpaca's Doublet", hands="Bhikku Gloves +3", ring1="Niqmaddu Ring",	ring2="Gere Ring",
+		head="Adhemar bonnet +1", neck="Fotia Gorget", ear1="Sherida Earring", ear2="Odr Earring",		
+		body="Mpaca's Doublet", hands="Ryuo tekko +1", ring1="Niqmaddu Ring", ring2="Gere Ring",
 		back="Sacro Mantle", waist="Moonbow Belt +1", legs="Mpaca's hose", feet="Mpaca's Boots"})
     
 	-- DEX MOD

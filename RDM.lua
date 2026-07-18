@@ -438,7 +438,9 @@ function init_gear_sets()
 	sets.Excalibur = {main='Excalibur'}
 	sets.Gleti = {sub="Gleti's Knife"}
 	sets.Genmei = {sub="Genmei shield"}
+	sets.Ammurapi = {sub="Ammurapi shield"}
 	sets.HolyWater = {neck="Nicander's necklace", ring2="Purity Ring"}
+	sets.LowMP = {body="Tanner's smock"}
 end
 
 -------------------------------------------------------------------------------------------------------------------
@@ -522,7 +524,11 @@ function job_state_change(stateField, newValue, oldValue)
 					equip(sets.Gleti)
 				end
 				if state.CombatForm.value ~= 'DW' then
-					equip(sets.Genmei)
+					if state.WeaponskillMode.value == 'Acc' then
+						equip(sets.Genmei)
+					else
+						equip(sets.Ammurapi)
+					end
 				end
 			elseif newValue =='Enspell1' then
 				enable('main','sub','range')
@@ -566,7 +572,11 @@ function customize_melee_set(meleeSet)
 		equip(sets.Gleti)
 	end
 	if state.CombatForm.value ~= 'DW' then
-		equip(sets.Genmei)
+		if state.WeaponskillMode.value == 'Acc' then
+			equip(sets.Genmei)
+		else
+			equip(sets.Ammurapi)
+		end
 	end
 	return meleeSet
 end
@@ -589,6 +599,12 @@ end
 -------------------------------------------------------------------------------------------------------------------
 -- Utility functions specific to this job.
 -------------------------------------------------------------------------------------------------------------------
+
+
+function convert_recast()
+	recast = windower.ffxi.get_ability_recasts()[49]
+	return recast > 0
+end
 
 -- Select default macro book on initial load or subjob change.
 function select_default_macro_book()

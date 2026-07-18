@@ -20,6 +20,8 @@ info.helix = S{"Geohelix", "Hydrohelix", "Anemohelix", "Pyrohelix", "Cryohelix",
 					}
 info.helix2 = S{"Geohelix II", "Hydrohelix II", "Anemohelix II", "Pyrohelix II", "Cryohelix II", "Ionohelix II", "Noctohelix II", "Luminohelix II"}
 
+info.banish = S{"Banish", "Banish II", "Banish III", "Banish IV", "Banishga", "Banishga II"}
+
 
 -- Custom functions --
 function get_obi_bonus(spell)    

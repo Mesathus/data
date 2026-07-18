@@ -1,0 +1,16 @@
+sets.exported = {
+    main="Verethragna",
+    ammo="Knobkierrie",
+    head="Blistering Sallet +1",
+    body="Mpaca's Doublet",
+    hands="Bhikku Gloves +3",
+    legs="Mpaca's Hose",
+    feet="Mpaca's Boots",
+    neck="Fotia Gorget",
+    waist="Moonbow Belt +1",
+    left_ear="Sherida Earring",
+    right_ear="Odr Earring",
+    left_ring="Niqmaddu Ring",
+    right_ring="Gere Ring",
+    back="Sacro Mantle",
+}
