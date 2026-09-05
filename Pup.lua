@@ -98,7 +98,7 @@ function init_gear_sets()
 
   sets.precast.JA['Maintenance'] = {ammo="Automaton Oil"}
 
-  sets.precast.JA.Maneuver = {main="Kenkonken",neck="Bfn. Collar +1",ear2="Burana Earring",body="Karagoz Farsetto +1",hands="Foire Dastanas +1",back="Dispersal Mantle"}
+  sets.precast.JA.Maneuver = {neck="Bfn. Collar +1",ear2="Burana Earring",body="Karagoz Farsetto +1",hands="Foire Dastanas +1",back="Dispersal Mantle"}
 
   -- Waltz set (chr and vit)
   sets.precast.Waltz = {

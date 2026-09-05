@@ -74,14 +74,14 @@ function init_gear_sets()
 
     -- Fast cast sets for spells
 
-    sets.precast.FC = {ammo="Impatiens",
-        head="Haruspex Hat +1",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Loquacious Earring",
-        body="Merlinic jubbah",hands="Volte gloves",ring1="Kishar Ring",
-        back="Swith Cape +1",waist="Witful Belt",legs="Lengo Pants",feet="Regal Pumps +1"}
+    sets.precast.FC = {ammo="Sapience orb",																		--2
+        head="Amalric coif +1",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Loquacious Earring",		--11, 4, 1, 1
+        body="Agwu's robe",hands="Volte gloves",ring1="Kishar Ring",ring2="Prolix Ring",						--8, 6, 4, 2
+        back="Fi follet Cape +1",waist="WEmbla sash",legs="Volte brais",feet="Amalric nails +1"}				--10, 5, 8, 6
 
     sets.precast.FC['Enhancing Magic'] = set_combine(sets.precast.FC, {waist="Siegel Sash"})
 
-    sets.precast.FC['Elemental Magic'] = set_combine(sets.precast.FC, {neck="Stoicheion Medal"})
+    sets.precast.FC['Elemental Magic'] = set_combine(sets.precast.FC, {head="Wicce petasos +3"})
 
     sets.precast.FC.Cure = set_combine(sets.precast.FC, {body="Heka's Kalasiris", back="Pahtli Cape"})
 
@@ -114,14 +114,14 @@ function init_gear_sets()
         back="Swith Cape +1",waist="Goading Belt",legs="Hagondes Pants",feet="Merlinic crackows"}
 
     sets.midcast.Cure = {
-        head="Nahtirah Hat",neck="Colossus's Torque",ear2="Loquacious Earring",
+        head="Nahtirah Hat",neck="Hoxne Torque",ear2="Loquacious Earring",
         body="Heka's Kalasiris",hands="Bokwus Gloves",ring1="Ephedra Ring",ring2="Sirona's Ring",
         back="Pahtli Cape",waist=gear.ElementalObi,legs="Hagondes Pants",feet="Hagondes Sabots"}
 
     sets.midcast.Curaga = sets.midcast.Cure
 
     sets.midcast['Enhancing Magic'] = {
-        neck="Colossus's Torque",
+        neck="Hoxne Torque",
         body="Manasa Chasuble",hands="Ayao's Gages",
         legs="Portent Pants"}
     
@@ -139,10 +139,10 @@ function init_gear_sets()
         body="Vanir Cotehardie",hands="Yaoyotl Gloves",ring1="Strendu Ring",ring2="Sangoma Ring",
         back="Refraction Cape",waist="Goading Belt",legs="Bokwus Slops",feet="Bokwus Boots"}
 
-    sets.midcast.Drain = {main="Lehbrailg +2",sub="Mephitis Grip",ammo="Sturm's Report",
-        head="Nahtirah Hat",neck="Aesir Torque",ear1="Psystorm Earring",ear2="Lifestorm Earring",
-        body="Vanir Cotehardie",hands="Yaoyotl Gloves",ring1="Excelsis Ring",ring2="Sangoma Ring",
-        back="Refraction Cape",waist="Fucho-no-Obi",legs="Bokwus Slops",feet="Wicce Sabots"}
+    sets.midcast.Drain = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
+        head="Pixie hairpin +1",neck="Erra pendant",ear1="Barkarole Earring",ear2="Regal Earring",
+        body="Spaekona's coat +3",hands="Spaekona's Gloves +3",ring1="Archon Ring",ring2="Evanescence Ring",
+        back="Aurist's Cape +1",waist="Fucho-no-Obi",legs="Spaekona's tonban +3",feet="Agwu's pigaches"}
     
     sets.midcast.Aspir = sets.midcast.Drain
 
@@ -159,25 +159,25 @@ function init_gear_sets()
 
     -- Elemental Magic sets
     
-    sets.midcast['Elemental Magic'] = {main="Lathi",sub="Niobid strap",ammo="Seraphic ampulla",
-        head="Merlinic hood",neck="Sanctity Necklace",ear1="Barkarole Earring",ear2="Regal Earring",
-        body="Spaekona's Coat +3",hands="Amalric gages +1",ring1="Sangoma Ring",ring2="Shiva Ring +1",
-        back="Bane Cape",waist="Orpheus's sash",legs="Merlinic shalwar",feet="Merlinic crackows"}
+    sets.midcast['Elemental Magic'] = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
+        head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
+        body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
+        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 
-    sets.midcast['Elemental Magic'].Resistant = {main="Lathi",sub="Enki strap",ammo="Pemphredo Tathlum",
-        head="Merlinic hood",neck="Sanctity Necklace",ear1="Barkarole Earring",ear2="Regal Earring",
-        body="Amalric doublet +1",hands="Amalric gages +1",ring1="Sangoma Ring",ring2="Shiva Ring +1",
-        back="Bane Cape",waist="Refoccilation stone",legs="Merlinic shalwar",feet="Merlinic crackows"}
+    sets.midcast['Elemental Magic'].Resistant = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
+        head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
+        body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
+        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 		
-	sets.midcast['Elemental Magic'].Burst = {main="Lathi",sub="Niobid strap",ammo="Seraphic ampulla",
-        head="Merlinic hood",neck="Mizukage-no-Kubikazari",ear1="Barkarole Earring",ear2="Regal Earring",
-        body="Spaekona's Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Locus Ring",
-        back="Seshaw Cape",waist="Orpheus's sash",legs="Merlinic shalwar",feet="Merlinic crackows"}
+	sets.midcast['Elemental Magic'].Burst = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
+        head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
+        body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
+        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 		
-	sets.midcast['Elemental Magic'].Burst2 = {main="Lathi",sub="Niobid strap",ammo="Pemphredo Tathlum",
-        head="Merlinic hood",neck="Mizukage-no-Kubikazari",ear1="Barkarole Earring",ear2="Regal Earring",
-        body="Amalric doublet +1",hands="Amalric gages +1",ring1="Mujin band",ring2="Locus Ring",
-        back="Seshaw Cape",waist="Orpheus's sash",legs="Merlinic shalwar",feet="Merlinic crackows"}
+	sets.midcast['Elemental Magic'].Burst2 = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
+        head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
+        body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
+        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 
     sets.midcast['Elemental Magic'].HighTierNuke = set_combine(sets.midcast['Elemental Magic'], {})
     sets.midcast['Elemental Magic'].HighTierNuke.Resistant = set_combine(sets.midcast['Elemental Magic'], {})
@@ -203,10 +203,10 @@ function init_gear_sets()
     -- Idle sets
     
     -- Normal refresh idle set
-    sets.idle = {ammo="Impatiens",
+    sets.idle = {ammo="Staunch tathlum +1",
         head="Befouled crown",neck="Loricate torque +1",ear1="Infused Earring",ear2="Loquacious Earring",
-        body="Amalric doublet +1",hands="Volte gloves",ring1="Sheltered Ring",ring2="Defending Ring",
-        back="Moonlight cape",waist="Hierarch Belt",legs="Volte Brais",feet="Herald's Gaiters"}
+        body="Wicce coat +3",hands="Volte gloves",ring1="Murky Ring",ring2="Defending Ring",
+        back="Moonlight cape",waist="Null Belt",legs="Volte Brais",feet="Herald's Gaiters"}
 		
 	sets.idle.Vagary = {main="Lathi",sub="Niobid strap",ammo="Pemphredo Tathlum",
         head="Merlinic hood",neck="Mizukage-no-Kubikazari",ear1="Barkarole Earring",ear2="Regal Earring",
@@ -221,10 +221,10 @@ function init_gear_sets()
 
     -- Idle mode scopes:
     -- Idle mode when weak.
-    sets.idle.Weak = {ammo="Impatiens",
-        head="Hagondes Hat",neck="Twilight Torque",ear1="Bloodgem Earring",ear2="Loquacious Earring",
-        body="Hagondes Coat",hands="Yaoyotl Gloves",ring1="Defending Ring",ring2="Paguroidea Ring",
-        back="Umbra Cape",waist="Hierarch Belt",legs="Nares Trews",feet="Hagondes Sabots"}
+    sets.idle.Weak = {ammo="Staunch tathlum +1",
+        head="Befouled crown",neck="Loricate torque +1",ear1="Infused Earring",ear2="Loquacious Earring",
+        body="Wicce coat +3",hands="Volte gloves",ring1="Murky Ring",ring2="Defending Ring",
+        back="Moonlight cape",waist="Null Belt",legs="Volte Brais",feet="Herald's Gaiters"}
     
     -- Town gear.
     sets.idle.Town = {main="Lehbrailg +2", sub="Zuuxowu Grip",ammo="Impatiens",

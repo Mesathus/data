@@ -308,7 +308,7 @@ function init_gear_sets()
 		-- 103%      Evanescence ring 5%     53% PDT
         
     sets.midcast.Cursna = {
-        head="Kaykaus Mitra +1",neck="Incanter's torque", --"Debilis Medallion",
+        head="Kaykaus Mitra +1",neck="Hoxne torque", --"Debilis Medallion",
         hands="Hieros Mittens",ring1="Stikini Ring +1", ring2="Menelaus's ring",
 		back="Oretania's cape +1",legs="Vanya slops",feet=gear.FeetCurse}
 		

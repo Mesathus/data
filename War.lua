@@ -269,7 +269,7 @@ function init_gear_sets()
 	sets.engaged = {ammo="Coiste Bodhar",																						-- 3
 		head="Boii Mask +3", neck="Warrior's bead necklace +2", left_ear="Schere Earring", right_ear="Boii Earring +2",			-- 7, 7, 6, 9
 		body="Sakpata's plate",	hands="Sakpata's Gauntlets", left_ring="Niqmaddu Ring", right_ring="Lehko Habhoka's Ring",		-- 8, 6, 0, 0
-		back="Null shawl", waist="Ioskeha Belt +1", legs="Pummeler's cuisses +4", feet="Pummeler's calligae",					-- 7, 9, 11, 9
+		back="Null shawl", waist="Ioskeha Belt +1", legs="Pummeler's cuisses +4", feet="Pummeler's calligae +4",					-- 7, 9, 11, 9
 	}	-- 18% base + 10 gifts + 5 merits = 33, 73 gear  = 106% DA			Su4/5 boots 7/6 DA, 100% DA finish neck, +6/8 sTP
 	
 	sets.engaged.Hybrid = {ammo="Coiste Bodhar",																				-- 3
@@ -303,7 +303,7 @@ function init_gear_sets()
     body="Sakpata's plate",
     hands="Sakpata's Gauntlets",
     legs="Sakpata's Cuisses",
-    feet="Pummeler's calligae",
+    feet="Pummeler's calligae +4",
     neck="Warrior's bead necklace +2",
     waist="Sailfi Belt +1",
     left_ear="Schere Earring",

@@ -61,7 +61,7 @@ function init_gear_sets()
     -- Precast Sets
     
     -- Precast sets to enhance JAs
-    sets.precast.JA['Chainspell'] = {body="Vitiation tabard +3"}
+    sets.precast.JA['Chainspell'] = {body="Vitiation tabard +4"}
     
 
     -- Waltz set (chr and vit)
@@ -75,8 +75,8 @@ function init_gear_sets()
     -- 80% Fast Cast (including trait) for all spells, plus 5% quick cast
     -- No other FC sets necessary.
     sets.precast.FC = {ammo="Staunch tathlum +1",
-        head="Atrophy chapeau +3",neck="Loricate torque +1",ear1="Malignance Earring",ear2="Lethargy earring +2",  --16, 0, 4, 9
-        body="Vitiation tabard +3",hands="Volte gloves",ring1="Kishar Ring", ring2="Defending ring",               --15, 6, 4, 0
+        head="Atrophy chapeau +4",neck="Loricate torque +1",ear1="Malignance Earring",ear2="Lethargy earring +2",  --16, 0, 4, 9
+        body="Vitiation tabard +4",hands="Volte gloves",ring1="Kishar Ring", ring2="Defending ring",               --15, 6, 4, 0
         back="Fi follet Cape +1",waist="Carrier's sash",legs="Malignance tights",feet="Malignance boots"}          --10, 0, 0, 0
 		-- 63% FC + 30% traits
 
@@ -187,18 +187,18 @@ function init_gear_sets()
 	
 	sets.midcast.Cursna = set_combine(sets.midcast.FastRecast, {
         head="Kaykaus Mitra +1",neck="Incanter's torque",
-        body="Vitiation tabard +3",hands="Hieros Mittens",ring1="Stikini Ring +1", ring2="Menelaus's ring",		
+        body="Vitiation tabard +4",hands="Hieros Mittens",ring1="Stikini Ring +1", ring2="Menelaus's ring",		
 		legs="Vanya slops",feet="Vanya clogs"})
 		
 	sets.midcast.EnhancingSkill = {main="Pukulatmuj +1",														--11
 		head="Befouled Crown",neck="Hoxne Torque",ear1="Mimir Earring",ear2="Andoaa Earring",					--16, 30, 10, 5
-		body="Vitiation Tabard +3",hands="Viti. Gloves +3",ring1="Stikini Ring +1",ring2="Stikini Ring +1",		--23, 24, 8, 8
+		body="Vitiation tabard +4",hands="Vitiation Gloves +4",ring1="Stikini Ring +1",ring2="Stikini Ring +1",		--23, 24, 8, 8
 		back="Ghostfyre Cape",waist="Olympus Sash",legs="Atrophy Tights +4",feet="Lethargy Houseaux +3"}		--10, 5, 22, 35
 		-- + 207 skill   + 420 base/merits  456 master = 663 before master levels      681 currently
 		
 	sets.midcast['Enhancing Magic'] = {sub = "Ammurapi shield", ammo="Staunch tathlum +1",
 		head = "Telchine cap", neck = "Duelist's torque +2", ear1 = "Mimir earring", ear2 = "Lethargy earring +2",
-		body = "Vitiation tabard +3", hands = "Atrophy gloves +4", ring1="Kishar ring", ring2="Stikini ring +1",
+		body = "Vitiation tabard +4", hands = "Atrophy gloves +4", ring1="Kishar ring", ring2="Stikini ring +1",
 		back = "Ghostfyre Cape", waist = "Embla sash", legs = "Telchine Braconi",feet = "Lethargy houseaux +3" }
 		
 	sets.midcast.Phalanx = set_combine(sets.midcast['Enhancing Magic'], {main="Sakpata's sword", 
@@ -216,9 +216,9 @@ function init_gear_sets()
 
     sets.midcast.Refresh = set_combine(sets.midcast['Enhancing Magic'],{
 		head="Amalric coif +1",
-		body="Atrophy tabard +3",legs = "Lethargy fuseau +3"})
+		body="Atrophy tabard +4",legs = "Lethargy fuseau +3"})
 		
-	sets.midcast.Gain = {hands="Vitiation gloves +3"}
+	sets.midcast.Gain = {hands="Vitiation gloves +4"}
 
     sets.midcast.Stoneskin = {neck ="Stone Gorget",waist="Siegel Sash",legs="Shedir Seraweels"}
 	
@@ -231,7 +231,7 @@ function init_gear_sets()
     sets.midcast['Enfeebling Magic'] = {main="Contemplator +1",sub="Enki strap",ammo="Regal gem",				--20
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",	--27, 0, 0, 0
         body="Lethargy Sayon +3",hands="Lethargy Gantherots +3",ring1="Stikini ring +1",ring2="Kishar ring",	--0, 29, 8, 0
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +3"}			--0, 14, 0 , 16
+        back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}			--0, 14, 0 , 16
 		-- 610/625 to cap     base 440 merits 476 master														--114=590
 		-- need 48 with master, earring 10, af body 2, obstinate sash 1 short 17 w/o MLs  15 more for Frazzle
 		-- Aminon 468 Mnd    439 mnd,  79 from cap
@@ -243,19 +243,19 @@ function init_gear_sets()
 	sets.midcast['Enfeebling Magic'].Resistant = {main="Contemplator +1",sub="Enki strap",ammo="Regal gem",
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",
         body="Lethargy Sayon +3",hands="Lethargy Gantherots +3",ring1="Stikini ring +1",ring2="Stikini ring +1",
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Chironic hose",feet="Vitiation boots +3"}
+        back=gear.CapeEnf,waist="Obstinate sash",legs="Chironic hose",feet="Vitiation boots +4"}
 		--waist to obstinate sash at r22
 		
 	sets.midcast['Enfeebling Magic'].BurstResistant = {main="Contemplator +1",sub="Enki strap",range="Ullr",
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",
         body="Lethargy Sayon +3",hands="Lethargy Gantherots +3",ring1="Stikini ring +1",ring2="Stikini ring +1",
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Chironic hose",feet="Vitiation boots +3"}
+        back=gear.CapeEnf,waist="Obstinate sash",legs="Chironic hose",feet="Vitiation boots +4"}
 		--waist to obstinate sash at r22
 	
 	sets.midcast['Enfeebling Magic'].Duration = {main="Contemplator +1",sub="Enki strap",ammo="Regal gem",			--20
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",		--26, 0, 0, 0
         body="Lethargy Sayon +3",hands="Regal cuffs",ring1="Stikini ring +1",ring2="Kishar ring",					--0, 0, 8, 0
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +3"}				--0, 7, 0 , 16
+        back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}				--0, 7, 0 , 16
 		
 	sets.midcast['Enfeebling Magic'].OA = sets.midcast['Enfeebling Magic']
 
@@ -270,23 +270,23 @@ function init_gear_sets()
     sets.midcast['Elemental Magic'] = {main="Bunzi's rod",sub="Ammurapi Shield",ammo="Ghastly tathlum +1",
         head="Lethargy chappel +3",neck="Sibyl scarf",ear1="Regal Earring",ear2="Malignance Earring",
         body="Lethargy Sayon +3",hands="Amalric gages +1",ring1="Freke Ring",ring2="Metamorph Ring +1",
-        back="Aurist's cape +1",waist="Orpheus's sash",legs="Amalric slops +1",feet="Amalric nails +1"}
+        back="Aurist's cape +1",waist="Orpheus's sash",legs="Amalric slops +1",feet="Vitiation boots +4"}
 		
 	sets.midcast['Elemental Magic'].Resistant = {main="Bunzi's rod",sub="Ammurapi Shield",ammo="Ghastly tathlum +1",
         head="Lethargy chappel +3",neck="Sibyl scarf",ear1="Regal Earring",ear2="Malignance Earring",
         body="Lethargy Sayon +3",hands="Amalric gages +1",ring1="Freke Ring",ring2="Metamorph Ring +1",
-        back="Aurist's cape +1",waist="Orpheus's sash",legs="Amalric slops +1",feet="Lethargy houseaux +3"}
+        back="Aurist's cape +1",waist="Orpheus's sash",legs="Amalric slops +1",feet="Vitiation boots +4"}
 		
 	sets.midcast['Elemental Magic'].Burst = {main="Bunzi's rod",sub="Ammurapi Shield",ammo="Ghastly tathlum +1",		--10, 0, 0
         head="Ea Hat +1",neck="Sibyl scarf",ear1="Regal Earring",ear2="Malignance Earring",								--7|7, 0, 0, 0
         body="Ea houppelande +1",hands="Amalric gages +1",ring1="Freke Ring",ring2="Mujin band",						--9|9, |5, 0, |5
-        back="Aurist's cape +1",waist="Orpheus's sash",legs="Lethargy fuseau +3",feet="Lethargy houseaux +3"}			--0, 0, 15, 0
+        back="Aurist's cape +1",waist="Orpheus's sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}				--0, 0, 15, 0
 		--41 MBB1   26 MBB2
 		
 	sets.midcast['Elemental Magic'].BurstResistant = {main="Bunzi's rod",sub="Ammurapi Shield",ammo="Ghastly tathlum +1",
         head="Ea Hat +1",neck="Sibyl scarf",ear1="Regal Earring",ear2="Malignance Earring",
         body="Ea houppelande +1",hands="Bunzi's gloves",ring1="Freke Ring",ring2="Metamorph Ring +1",
-        back="Aurist's cape +1",waist="Orpheus's sash",legs="Lethargy fuseau +3",feet="Lethargy houseaux +3"}
+        back="Aurist's cape +1",waist="Orpheus's sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}
 		--41 MBB1   16 MBB2
 		
 	sets.midcast['Elemental Magic'].OA = {ammo="Coiste Bodhar",
@@ -306,14 +306,14 @@ function init_gear_sets()
 
     sets.midcast.Drain = {ammo="Ullr",																				--FC				--Haste
         head="Pixie hairpin +1",neck="Erra pendant",ear1="Malignance Earring",ear2="Lethargy earring +2",  			--16, 0, 4, 9		--6, 0, 0, 0
-        body="Vitiation tabard +3",hands="Atrophy gloves +4",ring1="Evanescence Ring", ring2="Archon ring",    	    --15, 6, 4, 0		--3, 4
+        body="Vitiation tabard +4",hands="Atrophy gloves +4",ring1="Evanescence Ring", ring2="Archon ring",    	    --15, 6, 4, 0		--3, 4
         back="Fi follet Cape +1",waist="Fucho-no-obi",legs="Atrophy Tights +4",feet="Lethargy houseaux +3"}		    --10, 0, 0, 0		--0, 0, 9, 3
 
     sets.midcast.Aspir = sets.midcast.Drain
 	
 	sets.midcast['Absorb-TP'] = {ammo="Regal gem",																	--FC				--Haste
-        head="Atrophy chapeau +3",neck="Null loop",ear1="Malignance Earring",ear2="Lethargy earring +2",  			--16, 0, 4, 9		--6, 0, 0, 0
-        body="Vitiation tabard +3",hands="Volte gloves",ring1="Kishar Ring", ring2="Defending ring",        	    --15, 6, 4, 0		--3, 4
+        head="Atrophy chapeau +4",neck="Null loop",ear1="Malignance Earring",ear2="Lethargy earring +2",  			--16, 0, 4, 9		--6, 0, 0, 0
+        body="Vitiation tabard +4",hands="Volte gloves",ring1="Kishar Ring", ring2="Defending ring",        	    --15, 6, 4, 0		--3, 4
         back="Fi follet Cape +1",waist="Null belt",legs="Malignance tights",feet="Malignance boots"}			    --10, 0, 0, 0		--0, 0, 9, 3
 		-- 
 
@@ -322,7 +322,7 @@ function init_gear_sets()
 
     sets.midcast.EnhancingDuration = {sub = "Ammurapi shield", 
 		head = "Telchine cap",ear2="Lethargy earring +2",
-		body = "Vitiation tabard +3",hands = "Atrophy gloves +4",
+		body = "Vitiation tabard +4",hands = "Atrophy gloves +4",
 		waist = "Embla Sash",legs = "Telchine Braconi",feet = "Lethargy houseaux +3" }
         
     sets.buff.ComposureOther = {sub = "Ammurapi shield", 

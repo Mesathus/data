@@ -112,14 +112,14 @@ function init_gear_sets()
         Feet="Eschite Greaves", --15
     } --129~142     111~124 w/o Burt
      
-    sets.precast.JA['Invincible'] = set_combine(sets.Enmity, {legs="Caballarius breeches +1"})
-    sets.precast.JA['Shield Bash'] = set_combine(sets.Enmity, {ear1="Knightly earring", hands="Caballarius gauntlets +2"})    --sub="Aegis", 
+    sets.precast.JA['Invincible'] = set_combine(sets.Enmity, {legs="Caballarius breeches +3"})
+    sets.precast.JA['Shield Bash'] = set_combine(sets.Enmity, {ear1="Knightly earring", hands="Caballarius gauntlets +3"})    --sub="Aegis", 
     sets.precast.JA['Holy Circle'] = set_combine(sets.Enmity, {feet="Reverence leggings +4"})
-    sets.precast.JA['Sentinel'] = set_combine(sets.Enmity, {feet="Caballarius leggings +2"})
+    sets.precast.JA['Sentinel'] = set_combine(sets.Enmity, {feet="Caballarius leggings +3"})
     sets.precast.JA['Cover'] = set_combine(sets.Enmity, {head="Reverence coronet +2"})
-    sets.precast.JA['Rampart'] = set_combine(sets.Enmity, {head="Caballarius coronet +2"})
+    sets.precast.JA['Rampart'] = set_combine(sets.Enmity, {head="Caballarius coronet +3"})
     sets.precast.JA['Fealty'] = set_combine(sets.Enmity, {head="Caballarius surcoat +3"})
-    sets.precast.JA['Chivalry'] = {hands="Caballarius gauntlets +2"}
+    sets.precast.JA['Chivalry'] = {hands="Caballarius gauntlets +3"}
     sets.precast.JA['Divine Emblem'] = set_combine(sets.Enmity, {hands="Chevalier's sabatons +3"})
     sets.precast.JA['Sepulcher'] = set_combine(sets.Enmity, {})
     sets.precast.JA['Palisade'] = set_combine(sets.Enmity, {})

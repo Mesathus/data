@@ -75,22 +75,22 @@ function init_gear_sets()
 	--------------------------------------
 
 	-- Precast sets to enhance JAs
-    sets.precast.JA['Vallation'] = set_combine(sets.enmity, {body="Runeist coat +2", legs="Futhark trousers +3"})
+    sets.precast.JA['Vallation'] = set_combine(sets.enmity, {body="Runeist coat +3", legs="Futhark trousers +3"})
     sets.precast.JA['Valiance'] = sets.precast.JA['Vallation']
-    sets.precast.JA['Pflug'] = set_combine(sets.enmity, {feet="Runeist bottes +2"})
+    sets.precast.JA['Pflug'] = set_combine(sets.enmity, {feet="Runeist bottes +3"})
     sets.precast.JA['Battuta'] = set_combine(sets.enmity, {head="Futhark Bandeau +3"})
-    sets.precast.JA['Liement'] = set_combine(sets.enmity, {body="Futhark Coat +1"})
+    sets.precast.JA['Liement'] = set_combine(sets.enmity, {body="Futhark Coat +3"})
     sets.precast.JA['Lunge'] = {head="Nyame helm", neck="Sibyl scarf", ear1="Crematio Earring", ear2="Friomisi Earring",
             body="Agwu's robe", hands="Agwu's gages",ring1="Defending Ring", ring2="Metamorph Ring +1",
             back="Evasionist's Cape", waist="Orpheus's sash", legs="Agwu's slops", feet="Nyame sollerets"}
     sets.precast.JA['Swipe'] = sets.precast.JA['Lunge']
-    sets.precast.JA['Gambit'] = set_combine(sets.enmity, {hands="Runeist Mitons +2"})
-    sets.precast.JA['Rayke'] = set_combine(sets.enmity, {feet="Futhark Boots +1"})
-    sets.precast.JA['Elemental Sforzo'] = set_combine(sets.enmity, {body="Futhark Coat +1"})
-    sets.precast.JA['Swordplay'] = set_combine(sets.enmity, {hands="Futhark Mitons +1"})
+    sets.precast.JA['Gambit'] = set_combine(sets.enmity, {hands="Runeist Mitons +3"})
+    sets.precast.JA['Rayke'] = set_combine(sets.enmity, {feet="Futhark Boots +3"})
+    sets.precast.JA['Elemental Sforzo'] = set_combine(sets.enmity, {body="Futhark Coat +3"})
+    sets.precast.JA['Swordplay'] = set_combine(sets.enmity, {hands="Futhark Mitons +3"})
     sets.precast.JA['Embolden'] = set_combine(sets.enmity, {})
     sets.precast.JA['Vivacious Pulse'] = set_combine(sets.enmity, {head="Erilaz Galea +3",neck="Hoxne torque",
-																   ring1="Stikini ring +1",ring2="Stikini ring +1",legs="Runeist trousers +2"})
+																   ring1="Stikini ring +1",ring2="Stikini ring +1",legs="Runeist trousers +3"})
     sets.precast.JA['One For All'] = set_combine(sets.enmity, {})
     sets.precast.JA['Provoke'] = sets.enmity
 
@@ -137,7 +137,7 @@ function init_gear_sets()
     sets.midcast.FastRecast = set_combine(sets.precast.FC, {ammo="Staunch tathlum +1",ring1="Defending Ring",ring2="Murky ring",feet="Erilaz greaves +3"})
     sets.midcast['Enhancing Magic'] = {
 			head="Erilaz galea +3",neck="Incanter's Torque", left_ear="Mimir Earring",right_ear="Andoaa Earring",
-			body="Nyame mail",hands="Runeist mitons +2", left_ring="Defending Ring",right_ring="Murky Ring",
+			body="Nyame mail",hands="Runeist Mitons +3", left_ring="Defending Ring",right_ring="Murky Ring",
 			back=gear.CapeTank,waist="Olympus Sash", legs="Futhark trousers +3",feet="Erilaz greaves +3"}
 	
 	sets.midcast.EnhancingDuration =  set_combine(sets.midcast['Enhancing Magic'],{})
@@ -161,7 +161,7 @@ function init_gear_sets()
 	)
 	--388 base, 36 master, 16 merits 440, 60 from gear to cap
 		
-    sets.midcast['Regen'] = set_combine(sets.midcast['Enhancing Magic'], {waist="Sroda belt"})
+    sets.midcast['Regen'] = set_combine(sets.midcast['Enhancing Magic'], {head="Runeist bandeau +3",body="Futhark coat +3",waist="Sroda belt"})
 	sets.midcast['Refresh'] = set_combine(sets.midcast['Enhancing Magic'], {waist="Gishdubar sash"})
     sets.midcast['Stoneskin'] = {neck="Stone gorget",waist="Siegel Sash"}
 	sets.midcast['Aquaveil'] = sets.midcast.SIRD
@@ -173,7 +173,7 @@ function init_gear_sets()
 
     sets.idle = {ammo="Staunch Tathlum +1",
 		head="Nyame Helm",neck="Loricate Torque +1", left_ear="Cryptic Earring",right_ear="Eabani Earring",
-		body="Runeist coat +2",hands="Nyame gauntlets",left_ring="Sheltered Ring",right_ring="Moonlight Ring",
+		body="Runeist coat +3",hands="Nyame gauntlets",left_ring="Sheltered Ring",right_ring="Moonlight Ring",
 		back="Moonlight Cape",waist="Engraved Belt", legs="Carmine cuisses +1", feet="Erilaz greaves +3"}			
 			
 			
@@ -202,13 +202,13 @@ function init_gear_sets()
     
 	sets.engaged.TankMagic = {ammo="Staunch Tathlum +1",																--3
 		head="Nyame Helm",neck="Loricate Torque +1", left_ear="Sherida Earring",right_ear="Erilaz Earring +1",			--7, 6, 0, 0
-		body="Runeist coat +2",hands="Turms Mittens +1",left_ring="Moonlight Ring",right_ring="Moonlight Ring",			--0, 0, 5, 5
+		body="Runeist coat +3",hands="Turms Mittens +1",left_ring="Moonlight Ring",right_ring="Moonlight Ring",			--0, 0, 5, 5
 		back="Moonlight Cape",waist="Engraved Belt", legs="Erilaz leg guards +3", feet="Erilaz greaves +3"}				--0, 0, 13, 11
 		-- 50 DT  Sworn hat
 		
 	sets.engaged.TankParry = {ammo="Staunch Tathlum +1",																--3
 		head="Nyame Helm",neck="Loricate Torque +1", left_ear="Odnowa Earring +1",right_ear="Eabani Earring",			--7, 6, 3, 0
-		body="Runeist coat +2",hands="Turms Mittens +1",left_ring="Murky Ring",right_ring="Moonlight Ring",				--0, 0, 10, 5
+		body="Runeist coat +3",hands="Turms Mittens +1",left_ring="Murky Ring",right_ring="Moonlight Ring",				--0, 0, 10, 5
 		back="Moonlight Cape",waist="Engraved Belt", legs="Erilaz leg guards +3", feet="Turms Leggings +1"}				--0, 0, 13, 0
 		-- 47 DT  Sworn hat/body
 		

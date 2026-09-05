@@ -102,7 +102,7 @@ function init_gear_sets()
 
     sets.precast.JA['Spirit Link'] = {
         head="Vishap Armet +2",
-        hands="Peltast's Vambraces +2",
+        hands="Peltast's vambraces +3",
         feet="Pteroslaver Greaves +3",
         }
 
@@ -115,17 +115,17 @@ function init_gear_sets()
         }
 
     sets.precast.JA['Jump'] = {
-        ammo="Aurgelmir Orb +1",
+        ammo="Coiste Bodhar",
         head="Flamma Zucchetto +2",
         body="Pteroslaver Mail +3",
-        hands="Vishap Fng. Gaunt. +3",
+        hands="Vishap Finger Gauntlets +3",
         legs="Pteroslaver Brais +3",
         feet="Ostro Greaves",
-        neck="Vim Torque +1",
+        neck="Ainia collar",
         ear1="Sherida Earring",
         ear2="Telos Earring",
-        ring1="Petrov Ring",
-        ring2="Niqmaddu Ring",
+        ring1="Chirich Ring +1",
+        ring2="Lehko Habhoka's ring",
         back="Null shawl",
         waist="Ioskeha Belt +1",
         }
@@ -205,7 +205,7 @@ function init_gear_sets()
     sets.precast.WS['Impulse Drive'] = set_combine(sets.precast.WS, {
         ammo="Knobkierrie",
         ear2="Peltast's Earring +2",
-        body="Gleti's Cuirass",ring2="Sroda ring",
+        body="Gleti's Cuirass",ring2="Lehko Habhoka's ring",
         legs="Gleti's Breeches",
         })
 
@@ -228,7 +228,7 @@ function init_gear_sets()
 		
     sets.precast.WS['Stardiver'] = {ammo="Coiste Bodhar",        
         head="Peltast's Mezail +3", neck="Fotia gorget",ear1="Moonshade Earring",ear2="Peltast's Earring +2",
-        body="Gleti's Cuirass", hands="Peltast's vambraces +2",ring1="Niqmaddu Ring",ring2="Sroda Ring",
+        body="Gleti's Cuirass", hands="Peltast's vambraces +3",ring1="Niqmaddu Ring",ring2="Sroda Ring",
         back=gear.CapeStrWSD,waist="Fotia Belt",legs="Gleti's Breeches",feet="Nyame Sollerets",
         }
 
@@ -324,7 +324,7 @@ function init_gear_sets()
     sets.idle = {
         ammo="Staunch Tathlum +1", 		--3
         head="Gleti's Mask",			--6
-        body="Pteroslaver Mail +3", 	--
+        body="Gleti's cuirass", 		--9
         hands="Gleti's Gauntlets", 		--7
         legs="Carmine cuisses +1",		--
         feet="Gleti's Boots",			--5
@@ -332,10 +332,11 @@ function init_gear_sets()
         ear1="Eabani Earring",
         ear2="Infused Earring",
         ring1="Defending Ring",			--10
-        ring2="Shneddick Ring",
-        back="Null shawl", 				--10
+        ring2="Murky Ring",				--10
+        back="Null shawl", 				--
         waist="Carrier's Sash", 
         }
+		--50% PDT
 
     sets.idle.DT = {
         ammo="Staunch Tathlum +1", 		--3
@@ -391,7 +392,7 @@ function init_gear_sets()
 
     sets.engaged = {ammo="Coiste Bodhar",																					--3
         head="Flamma Zucchetto +2",neck="Dragoon's Collar +2",ear1="Sherida Earring",ear2="Telos Earring",					--0, 0, 5, 0	--5, 0, 0, 0
-        body="Peltast's plackart +2",hands="Peltast's vambraces +2",ring1="Niqmaddu Ring",ring2="Lehko Habhoka's ring",		--0, 6, 0, 0	--0, 0, 0, 0
+        body="Peltast's plackart +3",hands="Peltast's vambraces +3",ring1="Niqmaddu Ring",ring2="Lehko Habhoka's ring",		--0, 7, 0, 0	--0, 0, 0, 0
         back="Null shawl",waist="Ioskeha Belt +1", legs="Gleti's breeches", feet="Flamma Gambieras +2",						--7, 3, 0, 6	--0, 2, 0, 0
         } --30% DA   7% TA   3% QA     37% DA w/ sroda, 52% @ 1200	Pteroslaver Brais +3
 
@@ -401,7 +402,7 @@ function init_gear_sets()
 
     sets.engaged.Hybrid = {ammo="Coiste Bodhar",																		--3
 		head="Nyame Helm", neck="Dragoon's Collar +2", ear1="Sherida earring", ear2="Telos earring",					--7, 0, 0, 0		DA 	--4, 0, 5, 0
-		body="Gleti's Cuirass",	hands="Peltast's vambraces +2", ring1="Niqmaddu Ring", ring2="Lehko Habhoka's ring",	--9, 11, 0, 0			--9, 6, 0, 0
+		body="Gleti's Cuirass",	hands="Peltast's vambraces +3", ring1="Niqmaddu Ring", ring2="Lehko Habhoka's ring",	--9, 11, 0, 0			--9, 7, 0, 0
 		back="Null shawl", waist="Ioskeha Belt +1", legs="Gleti's breeches", feet="Nyame Sollerets",					--0, 0, 8, 7			--7, 3, 0, 4
         }  --42 PDT  25 DT			41% DA  48% w/ sroda, 63% @ 1200
 		
