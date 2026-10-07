@@ -294,7 +294,10 @@ function init_gear_sets()
 		
 	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {head = "Inyanga tiara +2"})
 	
-	sets.midcast.Phalanx = set_combine(sets.midcast['Enhancing Magic'], {body=gear.PhalanxBodyChironic,hands=gear.PhalanxHandsChironic})
+	sets.midcast.Phalanx = set_combine(sets.midcast['Enhancing Magic'], {
+		head=gear.PhalanxHeadChironic,
+		body=gear.PhalanxBodyChironic, hands=gear.PhalanxHandsChironic,
+		feet=gear.PhalanxFeetChironic})
         
     sets.midcast.Stoneskin = set_combine(sets.midcast['Enhancing Magic'], {
         head="Telchine cap",neck ="Stone Gorget",
@@ -341,7 +344,7 @@ function init_gear_sets()
     
     -- Idle sets (default idle set not needed since the other three are defined, but leaving for testing purposes)
     sets.idle = {main="Daybreak", sub="Genmei Shield",range="Nibiru Harp",
-        head=gear.RefreshHead,neck="Loricate torque +1",ear1="Etiolation Earring",ear2="Infused Earring",
+        head="Volte beret",neck="Loricate torque +1",ear1="Etiolation Earring",ear2="Infused Earring",
         body="Kaykaus bliaut +1",hands="Volte gloves",ring1="Stikini Ring +1",ring2="Stikini Ring +1",
         back="Moonlight cape",waist="Flume Belt",legs="Volte brais",feet="Fili Cothurnes +3"}
 

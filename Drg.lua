@@ -246,7 +246,7 @@ function init_gear_sets()
         head="Blistering sallet +1", 
         body="Gleti's Cuirass",
         hands="Gleti's Gauntlets",
-        legs="Peltast's Cuissots +2",
+        legs="Peltast's Cuissots +3",
         feet="Gleti's Boots",
         neck="Dragoon's Collar +2",
         ear1="Moonshade Earring",

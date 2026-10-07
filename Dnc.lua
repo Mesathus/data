@@ -49,6 +49,7 @@ function job_setup()
 
     state.CurrentStep = M{['description']='Current Step', 'Main', 'Alt'}
     state.SkillchainPending = M(false, 'Skillchain Pending')
+	state.Hoxne = M('Off', 'On')
 
     --determine_haste_group()
 end
@@ -82,6 +83,7 @@ function user_setup()
     send_command('bind ^` input /ja "Chocobo Jig" <me>')  --CTRL + `
     send_command('bind !` input /ja "Chocobo Jig II" <me>')  --ALT + `
 	send_command('bind !p input /item Panacea <me>')  --Alt + P
+	send_command('bind ^f10 gs c cycle Hoxne') --Ctrl + 'F10'
 
     select_default_macro_book()
 end
@@ -429,6 +431,7 @@ function init_gear_sets()
     sets.buff['Saber Dance'] = {legs="Horos Tights +4"}
 	sets.buff['Fan Dance'] = {hands="Horos Bangles +3"}
     sets.buff['Climactic Flourish'] = {head="Maculele Tiara +3"}
+	sets.hoxne =  {ammo="Hoxne Ampulla"}
 end
 
 
@@ -522,6 +525,12 @@ end
 -- Called by the default 'update' self-command.
 function job_update(cmdParams, eventArgs)
     determine_haste_group()
+	if state.Hoxne.value == 'On' then
+		equip(sets.hoxne)
+		disable('range', 'ammo')
+	else
+		enable('range', 'ammo')
+	end
 end
 
 

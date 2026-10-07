@@ -21,6 +21,7 @@ function get_sets()
     
     -- Load and initialize the include file.
     include('Mote-Include.lua')
+	include('Sef-Utility.lua')
 end
 
 function job_setup()
@@ -64,6 +65,8 @@ function user_setup()
     state.PhysicalDefenseMode:options('PDT', 'Hybrid', 'Killer')
 	bst_weapons = S{"Dolichenus", "Agwu's Axe", "Tauret", "Naegling", "Tri-edge", "Aymur", "Guttler", "Farsha", "Arktoi", "Skullrender", "Pangu", "Kumbhakarna", "Blurred knife +1"}
 
+	send_command('bind !p input /item Panacea <me>')  --Alt + P
+
     update_combat_form()
 	select_default_macro_book()
 end
@@ -79,6 +82,8 @@ end
 
 -- Define sets and vars used by this job file.
 function init_gear_sets()
+
+	include('Sef-Gear.lua')
     --------------------------------------
     -- Precast sets
     --------------------------------------
@@ -120,7 +125,7 @@ function init_gear_sets()
     sets.precast.Flourish1 = {}
     sets.precast.Flourish1['Violent Flourish'] = {body="Ankusa Jackcoat +1",legs="Iuitl Tights +1",feet="Iuitl Gaiters +1"}
 
-    sets.precast.FC = {ammo="Impatiens",
+    sets.precast.FC = {ammo="Sapience orb",
 		neck="Voltsurge Torque",ear1="Loquacious Earring",ear2="Etiolation Earring",
 		body="Sacro breastplate",hands="Leyline gloves",ring1="Prolix Ring",
 		legs="Arjuna breeches"}
@@ -132,7 +137,7 @@ function init_gear_sets()
     sets.precast.WS = {ammo="Crepuscular pebble",
         head="Gleti's Mask",neck="Fotia Gorget",ear1="Sherida Earring",ear2="Moonshade Earring",
         body="Gleti's cuirass",hands="Gleti's Gauntlets",ring1="Gere Ring",ring2="Epona's Ring",
-        back="Atheling Mantle",waist="Fotia Belt",legs="Gleti's Breeches",feet="Gleti's Boots"}
+        back="Null shawl",waist="Fotia Belt",legs="Gleti's Breeches",feet="Gleti's Boots"}
 
     sets.precast.WS.Acc = set_combine(sets.precast.WS, {})
 	
@@ -142,7 +147,8 @@ function init_gear_sets()
 		hands="Nyame gauntlets",
 		legs="Nyame Flanchard",
 		feet="Nyame Sollerets",
-		neck="Beastmaster collar +1",
+		neck="Republican Platinum Medal",
+		back="Sacro mantle",
 		waist="Kentarch belt +1",
 		left_ear="Sherida Earring",
 		right_ear="Moonshade Earring",
@@ -197,12 +203,16 @@ function init_gear_sets()
         back="Mollusca Mantle",waist="Hurch'lan Sash",legs="Iuitl Tights +1",feet="Iuitl Gaiters +1"}
 
     sets.midcast.Utsusemi = sets.midcast.FastRecast
+	
+	sets.midcast.Phalanx = {head=gear.PhalanxHeadPld, 
+		body=gear.PhalanxBodyTaeon, hands=gear.PhalanxHandsTaeon, 
+		legs=gear.PhalanxLegsTaeon, feet=gear.PhalanxFeetTaeon}
 
 
     -- PET SIC & READY MOVES
     sets.midcast.Pet.WS = {ammo="Hesperiidae",
         head="Nyame Helm",neck="Beastmaster collar +1",ear1="Domesticator's Earring",ear2="Enmerkar Earring",
-        body="Nyame mail",hands="Nukumi Manoplas +2",ring1="Angel's Ring",ring2="Cath Palug Ring",
+        body="Nyame mail",hands="Nukumi Manoplas +3",ring1="Angel's Ring",ring2="Cath Palug Ring",
         back="Ferine Mantle",waist="Isa belt",legs="Gleti's breeches",feet="Nyame sollerets"}
 
     sets.midcast.Pet.WS.Unleash = set_combine(sets.midcast.Pet.WS, {hands="Emicho gauntlets +1"})
@@ -225,12 +235,12 @@ function init_gear_sets()
     sets.idle = {
 		head="Malignance chapeau",neck="Loricate torque +1",ear1="Etiolation Earring",ear2="Infused Earring",
         body="Malignance tabard",hands="Malignance Gloves",ring1="Defending Ring",ring2="Sheltered Ring",
-        back="Moonlight cape",waist="Flume Belt",legs="Malignance tights",feet="Malignance Boots"
+        back="Moonlight cape",waist="Engraved Belt",legs="Malignance tights",feet="Skadi's Jambeaux +1"
 		}
 
-    sets.idle.Refresh = {head="Wivre Hairpin",body="Twilight Mail",hands="Ogier's Gauntlets",legs="Ogier's Breeches"}
+    sets.idle.Refresh = {}
 
-    sets.idle.Reraise = set_combine(sets.idle, {head="Twilight Helm",body="Twilight Mail"})
+    sets.idle.Reraise = set_combine(sets.idle, {head="Twilight Helm",body="Crepuscular Mail"})
 
     sets.idle.Pet = {
         head="Anwig Salade",neck="Shulmanu collar",ear1="Domesticator's Earring",ear2="Rimeice Earring",
@@ -239,7 +249,7 @@ function init_gear_sets()
 
     sets.idle.Pet.Engaged = {
         head="Anwig Salade",neck="Shulmanu collar",ear1="Domesticator's Earring",ear2="Rimeice Earring",  --enmerkar earring
-        body="Nyame mail",hands="Totemic Gloves +2",ring1="Defending Ring",ring2="Moonlight Ring",  --gleti hands/AF body
+        body="Nyame mail",hands="Gleti's gauntlets",ring1="Defending Ring",ring2="Moonlight Ring",  --gleti hands/AF body
         back="Moonlight cape",waist="Isa belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}  --tali'ah legs
 
     -- DEFENSE SETS
@@ -268,18 +278,28 @@ function init_gear_sets()
     -- Engaged sets
     --------------------------------------
 
-    sets.engaged = {ammo="Paeapua",
-        head="Felistris Mask",neck="Asperity Necklace",ear1="Suppanomimi",ear2="Brutal Earring",
-        body="Mes'yohi Haubergeon",hands="Xaddi Gauntlets",ring1="Oneiros Ring",ring2="Epona's Ring",
-        back="Atheling Mantle",waist="Patentia Sash",legs="Xaddi Cuisses",feet="Whirlpool Greaves"}
+    sets.engaged = {ammo="Coiste Bodhar",
+        head="Malignance chapeau",neck="Ainia collar",ear1="Sherida Earring",ear2="Eabani Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Sailfi belt +1",legs="Malignance tights",feet="Malignance boots"}
+		
+	sets.engaged.DW = {ammo="Coiste Bodhar",
+        head="Malignance chapeau",neck="Ainia collar",ear1="Sherida Earring",ear2="Eabani Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Reiki Yotai",legs="Malignance tights",feet="Malignance boots"}
 
-    sets.engaged.Acc = {ammo="Jukukik Feather",
-        head="Yaoyotl Helm",neck="Ziel Charm",ear1="Heartseeker Earring",ear2="Dudgeon Earring",
-        body="Mes'yohi Haubergeon",hands="Buremte Gloves",ring1="Mars's Ring",ring2="Oneiros Annulet",
-        back="Letalis Mantle",waist="Hurch'lan Sash",legs="Skadi's Chausses +1",feet="Whirlpool Greaves"}
+    sets.engaged.Acc = sets.engaged
+		
+	sets.engaged.Hybrid = {head="Malignance chapeau",neck="Null loop",ear1="Sherida Earring",ear2="Telos Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Engraved belt",legs="Malignance tights",feet="Malignance boots"}
+		
+	sets.engaged.Hybrid.DW = {head="Malignance chapeau",neck="Warder's charm +1",ear1="Sherida Earring",ear2="Eabani Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Reiki Yotai",legs="Malignance tights",feet="Malignance boots"}
 
-    sets.engaged.Killer = set_combine(sets.engaged, {body="Ferine Gausape +2",waist="Cetl Belt"})
-    sets.engaged.Killer.Acc = set_combine(sets.engaged.Acc, {body="Ferine Gausape +2",waist="Cetl Belt"})
+    sets.engaged.Killer = set_combine(sets.engaged, {})
+    sets.engaged.Killer.Acc = set_combine(sets.engaged.Acc, {})
     
     
     -- EXAMPLE SETS WITH PET MODES

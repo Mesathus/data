@@ -160,6 +160,11 @@ function init_gear_sets()
 		body = "Pedagogy gown +3", hands = "Telchine gloves", ring1="Kishar ring", ring2="Stikini ring +1",
 		back = "Fi Follet Cape +1", waist = "Embla sash", legs = "Telchine Braconi",feet = "Telchine pigaches" }
 		
+	sets.midcast.PhalanxSelf = set_combine(sets.midcast['Enhancing Magic'], {
+		head=gear.PhalanxHeadChironic,
+		body=gear.PhalanxBodyChironic, hands=gear.PhalanxHandsChironic,
+		gear.PhalanxFeetChironic})
+		
 	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main="Musa",sub="Khonsu",head="Arbatel Bonnet +3", body="Telchine chasuble",back="Lugh's cape"})
 	
 	sets.midcast.Refresh = set_combine(sets.midcast['Enhancing Magic'], {head="Amalric coif +1"})
@@ -512,6 +517,9 @@ end
 function job_post_midcast(spell, action, spellMap, eventArgs)
     if spell.action_type == 'Magic' then
         apply_grimoire_bonuses(spell, action, spellMap, eventArgs)
+		if spell.name == 'Phalanx' and not buffactive['accession'] then
+			equip(sets.midcast.PhalanxSelf)
+		end
     end
 	get_obi_bonus(spell)
 end

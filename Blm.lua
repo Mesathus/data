@@ -162,22 +162,22 @@ function init_gear_sets()
     sets.midcast['Elemental Magic'] = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
         head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
         body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
-        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
+        back="Aurist's Cape +1",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 
     sets.midcast['Elemental Magic'].Resistant = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
         head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
         body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
-        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
+        back="Aurist's Cape +1",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 		
 	sets.midcast['Elemental Magic'].Burst = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
         head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
         body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
-        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
+        back="Aurist's Cape +1",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 		
 	sets.midcast['Elemental Magic'].Burst2 = {main="Bunzi's rod",sub="Ammurapi shield",ammo="Pemphredo Tathlum",
         head="Wicce petasos +3",neck="Sibyl scarf",ear1="Barkarole Earring",ear2="Regal Earring",
         body="Wicce Coat +3",hands="Amalric gages +1",ring1="Mujin band",ring2="Shiva Ring +1",
-        back="Seshaw Cape",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
+        back="Aurist's Cape +1",waist="Orpheus's sash",legs="Wicce chausses +3",feet="Wicce sabots +3"}
 
     sets.midcast['Elemental Magic'].HighTierNuke = set_combine(sets.midcast['Elemental Magic'], {})
     sets.midcast['Elemental Magic'].HighTierNuke.Resistant = set_combine(sets.midcast['Elemental Magic'], {})

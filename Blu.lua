@@ -447,7 +447,7 @@ function init_gear_sets()
 		-- 10% DT
 
     sets.midcast['Blue Magic'].SkillBasedBuff = {--ammo="Mavi Tathlum",
-        head="Luhlaza Keffiyeh +3",neck="Mirage Stole +2",ear2="Hashishin earring +1",		--17, 20, 11
+        head="Luhlaza Keffiyeh +3",neck="Mirage Stole +2",ear2="Hashishin Earring +2",		--17, 20, 11
         body="Assimilator's Jubbah +4",ring1="Stikini Ring +1",ring2="Stikini Ring +1",		--25, 8, 8
         back="Cornflower Cape",legs="Hashishin Tayt +3",feet="Luhlaza Charuqs +3"}			--15, 33, 12
 
@@ -471,7 +471,7 @@ function init_gear_sets()
     -- Sets to return to when not performing an action.
 
     -- Gear for learning spells: +skill and AF hands.
-    sets.Learning = {hands="Assimilator's Bazubands +1"}
+    sets.Learning = {hands="Hashishin Bazubands +3"}
         --head="Luhlaza Keffiyeh +3",  
         --body="Assimilator's Jubbah",hands="Assimilator's Bazubands +1",
         --back="Cornflower Cape",legs="Mavi Tayt +2",feet="Luhlaza Charuqs"}
@@ -551,7 +551,7 @@ function init_gear_sets()
         back=gear.CritCape,waist="Reiki Yotai",legs="Carmine cuisses +1",feet={ name="Herculean Boots", augments={'Accuracy+26','"Triple Atk."+4','DEX+9','Attack+1',}}}
 
     sets.engaged.DW.Acc = {ammo="Coiste Bodhar",
-        head="Carmine Mask +1",neck="Mirage stole +2",ear1="Telos Earring",ear2="Hashishin Earring +1",
+        head="Carmine Mask +1",neck="Mirage stole +2",ear1="Telos Earring",ear2="Hashishin Earring +2",
         body="Adhemar jacket +1",hands="Adhemar Wristbands +1",ring1="Ilabrat Ring",ring2="Epona's Ring",
         back=gear.CritCape,waist="Reiki Yotai",legs="Carmine cuisses +1",feet={name="Herculean boots", augments={'Accuracy+26','"Triple Atk."+4','DEX+9','Attack+1'}}}
 		

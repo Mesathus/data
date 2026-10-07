@@ -21,11 +21,17 @@
 	gear.PhalanxHeadPld = {name="Valorous Mask", augments={'Accuracy+11','Weapon skill damage +2%','Phalanx +5','Accuracy+10 Attack+10','Mag. Acc.+1 "Mag.Atk.Bns."+1'}}
 	gear.PhalanxBodyPld = {name="Odyss. Chestplate", augments={'"Store TP"+4','Pet: Mag. Acc.+1','Phalanx +5'}}
 	
-	gear.PhalanxHeadChironic = {}
+	gear.PhalanxHeadChironic = {name="Chironic Hat", augments={'Pet: STR+4','Magic dmg. taken -1%','Phalanx +4'}}
 	gear.PhalanxBodyChironic = {name="Chironic Doublet", augments={'Pet: Accuracy+25 Pet: Rng. Acc.+25','Rng.Atk.+7','Phalanx +5','Accuracy+16 Attack+16','Mag. Acc.+1 "Mag.Atk.Bns."+1'}}
 	gear.PhalanxHandsChironic = {name="Chironic Gloves", augments={'MND+1','Mag. Acc.+25','Phalanx +4','Accuracy+3 Attack+3'}}
 	gear.PhalanxLegsChironic = {}
-	gear.PhalanxFeetChironic = {}
+	gear.PhalanxFeetChironic = {name="Chironic Slippers", augments={'Pet: "Store TP"+4','"Mag.Atk.Bns."+18','Phalanx +5'}}
+	
+	gear.PhalanxHeadHerc = {}
+	gear.PhalanxBodyHerc = {}
+	gear.PhalanxHandsHerc = {}
+	gear.PhalanxLegsHerc = {}
+	gear.PhalanxFeetHerc = {}
 	
 	--Melee stuff
 	gear.AdhemarBodyMelee = {name="Adhemar Jacket +1", augments={'STR+12','DEX+12','Attack+20'}}

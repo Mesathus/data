@@ -44,14 +44,14 @@ function init_gear_sets()
 
 	-- Precast Sets
 	-- Precast sets to enhance JAs
-	sets.precast.JA['Diabolic Eye'] = {hands="Fallen's Finger Gauntlets +2"}
-    sets.precast.JA['Arcane Circle'] = {feet="Ignominy Sollerets +3"}
-    sets.precast.JA['Nether Void'] = {legs="Heath. Flanchard +1"}
-    sets.precast.JA['Souleater'] = {head="Ignominy Burgonet +3"}
-    sets.precast.JA['Weapon Bash'] = {hands="Ignominy Gauntlets +3"}
-    sets.precast.JA['Last Resort'] = {back="Ankou's Mantle",feet="Fallen's Sollerets"}
+	sets.precast.JA['Diabolic Eye'] = {hands="Fallen's Finger Gauntlets +3"}
+    sets.precast.JA['Arcane Circle'] = {feet="Ignominy Sollerets +2"}
+    sets.precast.JA['Nether Void'] = {legs="Heath. Flanchard +3"}
+    sets.precast.JA['Souleater'] = {head="Ignominy Burgonet +2"}
+    sets.precast.JA['Weapon Bash'] = {hands="Ignominy Gauntlets +2"}
+    sets.precast.JA['Last Resort'] = {back="Ankou's Mantle",feet="Fallen's Sollerets +3"}
     sets.precast.JA['Dark Seal'] = {head="Fallen's Burgeonet +3"}
-    sets.precast.JA['Blood Weapon'] = {body="Fallen's Cuirass"}
+    sets.precast.JA['Blood Weapon'] = {body="Fallen's Cuirass +3"}
      
 	Ankou_DA ={ name="Ankou's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','"Dbl.Atk."+10',}}
     Ankou_WSDmg ={ name="Ankou's Mantle", augments={'VIT+20','Accuracy+20 Attack+20','VIT+10','Weapon skill damage +10%',}}
@@ -92,7 +92,7 @@ function init_gear_sets()
                    
 	-- Specific spells
 	sets.midcast.Endark = {
-        head="Ignominy Burgonet +3",
+        head="Ignominy Burgonet +2",
         neck="Erra Pendant",
         ear2="Dark Earring",
         ear1="Loquacious Earring",
@@ -102,17 +102,17 @@ function init_gear_sets()
         right_ring="Evanescence Ring",
         waist="Casso sash",
         legs="Eschite cuisses",
-        feet="Carmine Greaves",
+        feet="Carmine Greaves +1",
         back="Niht Mantle",}
  
     sets.midcast['Endark II'] = set_combine(sets.midcast.Endark, {})
 	
 	sets.midcast['Dark Magic'] = {ammo="Pemphredo Tathlum",
-        head="Ignominy Burgonet +3",
+        head="Ignominy Burgonet +2",
         body="Carmine Scale Mail +1",
-        hands="Fallen's Finger Gauntlets +2",
+        hands="Fallen's Finger Gauntlets +3",
         legs="Fallen's Flanchard +3",
-        feet="Ignominy Sollerets +3",
+        feet="Ignominy Sollerets +2",
         neck="Erra Pendant",
         waist="Eschan Stone",
         left_ear="Dignitary's Earring",
@@ -126,7 +126,7 @@ function init_gear_sets()
         body="Carmine Scale Mail +1",
         hands="Leyline Gloves",
         legs="Eschite cuisses",
-        feet="Ignominy Sollerets +3",
+        feet="Ignominy Sollerets +2",
         neck="Erra Pendant",
         waist="Eschan Stone",
         left_ear="Dignitary's Earring",
@@ -138,7 +138,7 @@ function init_gear_sets()
 	sets.midcast['Dread Spikes'] = set_combine(sets.midcast['Dark Magic'], {
 		ammo="Egoist's Tathlum",
         head=OdysHelm_WSDmg,
-        body="Heathen's Cuirass +1",
+        body="Heathen's Cuirass +3",
         hands="Ratri Gadlings",
         legs="Flamma Dirs +2",
         feet="Ratri Sollerets +1",
@@ -152,7 +152,7 @@ function init_gear_sets()
 		
 	sets.midcast.Absorb = set_combine(sets.midcast['Dark Magic'], {
 		ammo="Pemphredo Tathlum",
-        head="Ignominy Burgonet +3",
+        head="Ignominy Burgonet +2",
         body="Carmine Scale Mail +1",
 		hands="Pavor Gauntlets",
         legs="Fallen's Flanchard +3",
@@ -170,7 +170,7 @@ function init_gear_sets()
         hands="Leyline Gloves",
         waist="Eschan Stone",
         legs="Eschite cuisses",
-        feet="Ignominy Sollerets +3",
+        feet="Ignominy Sollerets +2",
         back=Ankou_FC})
                    
 	sets.midcast.Drain = set_combine(sets.midcast['Dark Magic'], {
@@ -219,11 +219,11 @@ function init_gear_sets()
         -- back=Ankou_TP}
 		
 	sets.precast.WS = {ammo="Knobkierrie",
-        head="Sakpata's Helm",
+        head="Nyame helm",
         body="Nyame mail",
-        hands="Sakpata's Gauntlets",
-        legs="Nyame Flanchard",
-        feet="Sakpata's Leggings",
+        hands="Nyame gauntlets",
+        legs="Fallen's Flanchard +3",
+        feet="Heathen's Sollerets +3",
         neck="Abyssal Bead Necklace +2",
         waist="Fotia Belt",
         left_ear="Brutal Earring",
@@ -231,6 +231,17 @@ function init_gear_sets()
         left_ring="Regal Ring",
         right_ring="Niqmaddu Ring",
         back=Ankou_TP}
+		
+	sets.precast.WS.Multi = {ammo="Coiste Bodhar",																		-- 3
+		head="Heathen's burgeonet +3", neck="Fotia gorget", left_ear="Schere Earring", right_ear="Heathen's Earring +2",		-- 6, 7, 6, 9
+		body="Sakpata's plate",	hands="Sakpata's Gauntlets", left_ring="Niqmaddu Ring", right_ring="Sroda Ring",		-- 8, 6, 0, 0
+		back=gear.CapeStrDA, waist="Fotia belt", legs="Sakpata's cuisses", feet="Sakpata's leggings",					-- 10, 9, 7, 4
+		} --18% base + 10 gifts + 75% DA gear
+	
+	sets.precast.WS.Magic = {ammo="Knobkierrie",
+        head="Nyame helm",neck="Sibyl scarf",ear1="Moonshade Earring",ear2="Friomisi earring",
+        body="Nyame mail",hands="Nyame gauntlets",ring1="Shiva Ring +1",ring2="Epaminondas's Ring",
+        back=gear.CapeStrWSD,waist="Orpheus's sash",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 
 	sets.precast.WS.SomeAcc = set_combine(sets.precast.WS, {})
 	sets.precast.WS.Acc = set_combine(sets.precast.WS, {})
@@ -294,35 +305,9 @@ function init_gear_sets()
     sets.precast.WS['Quietus'].FullAcc = set_combine(sets.precast.WS['Quietus'].Acc, {legs="Ignominy Flanchard +3"})
     sets.precast.WS['Quietus'].Fodder = set_combine(sets.precast.WS.Fodder, {})
 	
-    sets.precast.WS['Torcleaver'] = set_combine(sets.precast.WS, {
-		ammo="Knobkierrie",
-        head="Sakpata's Helm",
-        body="Ignominy Cuirass +3",
-        hands="Sakpata's Gauntlets",
-        legs="Fallen's Flanchard +3",			-- 5 STP
-        feet="Sulevia's Leggings +2",
-        neck="Abyssal Bead Necklace +2",
-        waist="Sailfi Belt +1",
-        left_ear="Thrud Earring",
-        right_ear="Moonshade Earring",
-        left_ring="Regal Ring",
-        right_ring="Niqmaddu Ring",
-        back=Ankou_WSDmg})
+    sets.precast.WS['Torcleaver'] = set_combine(sets.precast.WS, {})
 		
-    sets.precast.WS['Torcleaver'].SomeAcc = set_combine(sets.precast.WS['Torcleaver'], {
-		ammo="Knobkierrie",
-        head="Sakpata's Helm",
-        body="Ignominy Cuirass +3",
-        hands="Sakpata's Gauntlets",
-        legs="Fallen's Flanchard +3",			-- 5 STP
-        feet="Sulevia's Leggings +2",
-        neck="Abyssal Bead Necklace +2",
-        waist="Fotia Belt",
-        left_ear="Thrud Earring",
-        right_ear="Moonshade Earring",
-        left_ring="Regal Ring",
-        right_ring="Niqmaddu Ring",
-        back=Ankou_WSDmg})
+    sets.precast.WS['Torcleaver'].SomeAcc = set_combine(sets.precast.WS['Torcleaver'], {})
 		
     sets.precast.WS['Torcleaver'].Acc = set_combine(sets.precast.WS['Torcleaver'].SomeAcc, {
 		head="Sakpata's Helm",
@@ -381,20 +366,7 @@ function init_gear_sets()
     sets.precast.WS['Insurgency'].FullAcc = set_combine(sets.precast.WS['Insurgency'].Acc, {})
     sets.precast.WS['Insurgency'].Fodder = set_combine(sets.precast.WS.Fodder, {})
 	
-    sets.precast.WS['Resolution'] = set_combine(sets.precast.WS, {
-		ammo="Seething Bomblet +1",
-        head="Sakpata's Helm",    		-- 0 STP	 5 DA
-        body="Sakpata's Breastplate",	-- 			 8 DA
-        hands="Sakpata's Gauntlets",	-- 5 STP	 6 DA 
-        legs="Ignominy Flanchard +3",	--			10 DA
-        feet="Sakpata's Leggings",		-- 0 STP	 4 DA
-        neck="Fotia Gorget",
-        waist="Fotia Belt",
-        left_ear="Moonshade Earring",
-        right_ear="Lugra Earring +1",		-- 1 STP	 5 DA
-        left_ring="Regal Ring",
-        right_ring="Niqmaddu Ring",		--			 3 QA	(total: 3 QA, 5 TA, 28 DA)
-        back=Ankou_DA})
+    sets.precast.WS['Resolution'] = set_combine(sets.precast.WS.Multi, {})
 		
     sets.precast.WS['Resolution'].SomeAcc = set_combine(sets.precast.WS['Resolution'], {})
     sets.precast.WS['Resolution'].Acc = set_combine(sets.precast.WS['Resolution'].SomeAcc, {})
@@ -407,7 +379,7 @@ function init_gear_sets()
         body="Flamma Korazin +2",
         hands="Flamma Manopolas +2",
         legs="Flamma Dirs +2",			-- 8 STP
-        feet="Ignominy Sollerets +3",
+        feet="Ignominy Sollerets +2",
         neck="Fotia Gorget",
         waist="Fotia Belt",
         left_ear="Moonshade Earring",
@@ -416,21 +388,7 @@ function init_gear_sets()
         right_ring="",
         back=Ankou_WSDmg}
 	
-	sets.precast.WS['Shadow of Death'] = {
-		ammo="Knobkierrie",
-        head="Pixie Hairpin +1",
-		neck="Sanctity Necklace",
-		ear1="Malignance Earring",
-		ear2="Moonshade Earring",
-        body="Sacro Breastplate",
-		hands="Fallen's Finger Gauntlets +3",
-		ring1="Niqmaddu Ring",
-		ring2="Archon Ring",
-        back=STR_DA,
-		waist="Hachirin-no-Obi",
-		legs="Fallen's Flanchard +3",
-		feet="Ignominy Sollerets +3"
-	}
+	sets.precast.WS['Shadow of Death'] = sets.precast.WS.Magic
 	
 	sets.precast.WS['Infernal Scythe'] = sets.precast.WS['Shockwave']
 	sets.precast.WS['Full Break'] = sets.precast.WS['Shockwave']
@@ -603,7 +561,7 @@ function init_gear_sets()
         back=Ankou_TP}
 		
     sets.engaged.Hybrid = {
-        ammo="Seething Bomblet +1",
+        ammo="Coiste bodhar",
         head="Sakpata's Helm",				--  7% DT
         body="Sakpata's Breastplate",		-- 10% DT
         hands="Sakpata's Gauntlets",		--  8% DT
@@ -633,9 +591,9 @@ function init_gear_sets()
         back=Ankou_TP}
 		
     sets.engaged.FullAcc = {ammo="Seething Bomblet +1",
-        head="Ignominy Burgonet +3",		
+        head="Ignominy Burgonet +2",		
         body="Ignominy Cuirass +3",
-        hands="Ignominy Gauntlets +3",		
+        hands="Ignominy Gauntlets +2",		
         legs="Ignominy Flanchard +3",	
         feet="Flamma Gambieras +2",			-- 6 STP
         neck="Abyssal Bead Necklace +2",			-- 4 STP

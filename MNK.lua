@@ -30,10 +30,11 @@ end
 
 -- Setup vars that are user-dependent.  Can override this function in a sidecar file.
 function user_setup()
-    state.OffenseMode:options('Hybrid', 'Normal', 'Acc', 'SB', 'Defense')
+    state.OffenseMode:options('SB', 'Hybrid', 'Normal', 'Acc', 'Defense')
     state.WeaponskillMode:options('Normal', 'SB', 'Acc')
     state.HybridMode:options('Normal', 'PDT', 'Counter')
     state.PhysicalDefenseMode:options('PDT', 'HP')
+	state.IdleMode:options('Normal', 'MDB')
 	state.Hoxne = M('Off', 'On')
 
     update_combat_form()
@@ -60,6 +61,9 @@ function init_gear_sets()
     include('Sef-Utility.lua')
 	include('Sef-Gear.lua')
     
+	sets.enmity = {head="Halitus helm", neck="Moonlight necklace", ear2="Cryptic earring", 
+		body="Emet harness +1", hands="Kurys gloves", ring1="Murky ring", ring2="Supershear ring",
+		feet="Ahosi leggings"}
 	
     -- Precast sets to enhance JAs on use
     sets.precast.JA['Hundred Fists'] = {legs="Hesychast's Hose +3"}
@@ -70,6 +74,12 @@ function init_gear_sets()
     sets.precast.JA['Footwork'] = {feet="Bhikku Gaiters +3"}
     sets.precast.JA['Formless Strikes'] = {body="Hesychast's Cyclas +3"}
     sets.precast.JA['Mantra'] = {feet="Hesychast's Gaiters +3"}
+	
+	sets.precast.JA['Vallation'] = sets.enmity
+    sets.precast.JA['Valiance'] = sets.enmity
+    sets.precast.JA['Pflug'] = sets.enmity
+	sets.precast.JA['Swordplay'] = sets.enmity
+
 
     sets.precast.JA['Chi Blast'] = {
         head="Hesychast's Crown +3",
@@ -228,12 +238,18 @@ function init_gear_sets()
 	
     -- Midcast Sets
     sets.midcast.FastRecast = sets.precast.FC
+	
+	sets.midcast.Phalanx = {head=gear.PhalanxHeadTaeon, 
+		body=gear.PhalanxBodyTaeon, hands=gear.PhalanxHandsTaeon, 
+		legs=gear.PhalanxLegsTaeon, feet=gear.PhalanxFeetTaeon}
         
     -- Specific spells
     sets.midcast.Utsusemi = {
         head="Kendatsuba Jinpachi +1",ear2="Loquacious Earring",
         body="Emet Harness +1",hands="Malignance Gloves",ring2="Defending Ring",
         back="Moonlight Cape", waist="Moonbow Belt +1",legs="Malignance Tights",feet=gear.HercFeetFC}
+		
+	sets.midcast['Flash'] = set_combine(sets.midcast.FastRecast, sets.enmity)
 
     
     -- Sets to return to when not performing an action.
@@ -248,6 +264,11 @@ function init_gear_sets()
         head="Malignance Chapeau",neck="Loricate Torque +1",ear1="Eabani Earring",ear2="Sanare Earring",
         body="Malignance Tabard",hands="Malignance Gloves",ring1="Sheltered Ring",ring2="Defending Ring",
         back="Moonlight Cape",waist="Engraved Belt",legs="Malignance Tights",feet="Hermes' Sandals"}
+		
+	sets.idle.MDB = {ammo="Staunch Tathlum +1",
+        head="Malignance chapeau",neck="Loricate Torque +1",ear1="Eabani Earring",ear2="Sanare Earring",
+        body="Malignance tabard",hands="Mpaca's Gloves",ring1="Murky Ring",ring2="Defending Ring",
+        back="Moonlight Cape",waist="Engraved Belt",legs="Mpaca's hose",feet="Mpaca's boots"}
 
     sets.idle.Town = sets.idle
     
@@ -330,23 +351,23 @@ function init_gear_sets()
 		back="Null shawl", waist="Moonbow Belt +1", legs="Bhikku Hose +3", feet="Anchorite's Gaiters +4"
 	}
 		
-	sets.engaged.Hybrid = {ammo="Staunch Tathlum +1",															--3
+	sets.engaged.Hybrid = {ammo="Coiste bodhar",																--3
 		head="Mpaca's cap", neck="Mnk. Nodowa +2", ear1="Sherida Earring", ear2="Schere Earring",   			--0, 0, 0, 0
 		body="Mpaca's Doublet",	hands="Malignance Gloves", ring1="Niqmaddu Ring", ring2="Gere Ring",			--10, 5, 0, 0
-		back="Null shawl", waist="Moonbow Belt +1", legs="Bhikku Hose +3", feet="Anchorite's Gaiters +4"		--0, 6, 14, 6
-	}	-- 44% PDT
+		back=gear.CapeSTP, waist="Moonbow Belt +1", legs="Bhikku Hose +3", feet="Anchorite's Gaiters +4"		--10, 6, 14, 0
+	}	-- 48% PDT
 	
 	sets.engaged.Defense = {ammo="Staunch Tathlum +1",															--3
 		head="Malignance Chapeau", neck="Mnk. Nodowa +2", ear1="Sherida Earring", ear2="Schere Earring", 		--6, 0, 0, 0
 		body="Malignance Tabard", hands="Malignance Gloves", ring1="Niqmaddu Ring", ring2="Gere Ring",			--9, 5, 0, 0
-		back="Null shawl", waist="Moonbow Belt +1", legs="Bhikku Hose +3", feet="Malignance boots"				--0, 6, 14, 4
-	}	-- 47% PDT
+		back=gear.CapeSTP, waist="Moonbow Belt +1", legs="Bhikku Hose +3", feet="Malignance boots"				--10, 6, 14, 4
+	}	-- 57% PDT
 	
 	sets.engaged.SB = {ammo="Staunch Tathlum +1",																	--3
-		head="Bhikku crown +3", neck="Mnk. Nodowa +2", ear1="Sherida Earring", ear2="Schere Earring", 				--11, 0, 0, 0		--14, 0, |5, 3
+		head="Bhikku crown +3", neck="Mnk. Nodowa +2", ear1="Sherida Earring", ear2="Dignitary's Earring", 			--11, 0, 0, 0		--14, 0, |5, 5
 		body="Kendatsuba samue +1",	hands="Malignance Gloves", ring1="Niqmaddu Ring", ring2="Gere Ring",			--0, 5, 0, 0		--12, 0, |5, 0
 		back=gear.CapeSTP, waist="Moonbow Belt +1", legs="Bhikku Hose +3", feet="Anchorite's Gaiters +4"			--10, 6, 14, 0		--0, |15, 0, 0
-	}	-- 35 SB + 17 SB + 25 SB2 = 76        49% PDT
+	}	-- 38 SB + 17 SB + 25 SB2 = 80        49% PDT
 	
 
     -- Hundred Fists/Impetus melee set mods
@@ -391,6 +412,7 @@ function init_gear_sets()
 	sets.boost = {waist="Ask Sash"}
 	sets.hoxne =  {ammo="Hoxne Ampulla"}
 	sets.footwork_kick_feet = {feet="Anchorite's Gaiters +4"}
+	
 end
 
 -------------------------------------------------------------------------------------------------------------------

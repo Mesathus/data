@@ -381,6 +381,7 @@ function init_gear_sets()
 	
 	sets.midcast['Poisonga'] = set_combine(sets.midcast.FastRecast, sets.TreasureHunter)
 	
+	sets.midcast['Absorb-TP'] = set_combine(sets.midcast['Elemental Magic'], {})
 
     -- Ranged gear
     sets.midcast.RA = {
@@ -417,7 +418,7 @@ function init_gear_sets()
 		back="Kayapa cape",waist="Yemaya belt",legs="Malignance tights",feet="Malignance boots"}
 
     sets.idle.Town = {
-        head="Turms cap +1",neck="Tanner's torque",
+        neck="Tanner's torque",
         body="Tanner's smock",hands="Tanner's gloves",ring1="Orvail Ring +1",
         back="Shadow Mantle",waist="Tanner's belt",legs="Pillager's Culottes +3",feet="Pillager's Poulaines +4"}
 		

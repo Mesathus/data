@@ -159,6 +159,11 @@ function init_gear_sets()
 		waist="Embla sash", legs = "Telchine Braconi", feet="Telchine pigaches"}
 		
 	sets.midcast['Haste'] = sets.midcast['Enhancing Magic']
+	
+	sets.midcast['Phalanx'] = sets_combine(sets.midcast['Enhancing Magic'], {
+		head=gear.PhalanxHeadChironic,
+		body=gear.PhalanxBodyChironic, hands=gear.PhalanxHandsChironic,
+		gear.PhalanxFeetChironic})
 
     sets.midcast.Stoneskin = {
         neck="Stone Gorget",ring1="Defending Ring",ring2="Gelatinous ring +1",

@@ -90,10 +90,10 @@ function init_gear_sets()
 	-- Ranged sets (snapshot)
 	
 	sets.precast.RA = {
-		head="Amini gapette +2", neck="Scout's gorget +2",   											--8, 4
+		head="Amini gapette +3", neck="Scout's gorget +2",   											--9, 4
 		body="Amini Caban +3",hands="Carmine finger gauntlets +1",ring1="Crepuscular ring",   			--0, 8, 3
 		back=gear.SnapCape,waist="Yemaya Belt",legs="Adhemar kecks +1",feet="Meghanada jambeaux +2"}	--10, 5r, 10, 10
-	-- 53 +10 traits
+	-- 54 +10 traits
 
 	-- Weaponskill sets
 	-- Default set for any weaponskill that isn't any more specifically defined

@@ -108,16 +108,20 @@ function init_gear_sets()
 
 	-- Weaponskill sets
 	
-	sets.precast.WS = {ammo="Seething bomblet +1",
-        head="Nyame Helm",neck="Fotia gorget", left_ear="Sherida Earring",right_ear="Odnowa Earring +1",
+	sets.precast.WS = {ammo="Knobkierre",
+        head="Nyame Helm",neck="Republican platinum medal", left_ear="Sherida Earring",right_ear="Moonshade Earring",
 		body="Nyame Mail",hands="Nyame gauntlets",left_ring="Regal Ring",right_ring="Epaminondas's Ring",
+		back="Null shawl",waist="Sailfi belt +1", legs="Nyame Flanchard", feet="Nyame sollerets"}
+	
+	sets.precast.WS.Multi = {ammo="Seething bomblet +1",
+        head="Nyame Helm",neck="Fotia gorget", left_ear="Sherida Earring",right_ear="Moonshade Earring",
+		body="Nyame Mail",hands="Nyame gauntlets",left_ring="Regal Ring",right_ring="Niqmaddu Ring",
 		back="Null shawl",waist="Fotia belt", legs="Nyame Flanchard", feet="Nyame sollerets"}
 	
 	
-	
-    sets.precast.WS['Resolution'] = set_combine(sets.precast.WS, {ear2="Telos Earring"})
+    sets.precast.WS['Resolution'] = set_combine(sets.precast.WS.Multi, {hands="Erilaz gauntlets +3", ring1="Sroda ring"})
     sets.precast.WS['Resolution'].Acc = set_combine(sets.precast.WS['Resolution'].Normal)
-    sets.precast.WS['Dimidiation'] = set_combine(sets.precast.WS, {ammo="Knobkierrie",ear2="Mache earring +1",ring2="Ilabrat Ring"})
+    sets.precast.WS['Dimidiation'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Dimidiation'].Acc = set_combine(sets.precast.WS['Dimidiation'].Normal)
     sets.precast.WS['Herculean Slash'] = set_combine(sets.precast['Lunge'], {})
     sets.precast.WS['Herculean Slash'].Acc = set_combine(sets.precast.WS['Herculean Slash'].Normal, {})

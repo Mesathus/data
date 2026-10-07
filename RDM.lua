@@ -101,7 +101,7 @@ function init_gear_sets()
 		
 	sets.precast.WS['Savage Blade'] = {ammo="Coiste Bodhar",
         head="Vitiation chapeau +4",neck="Republican Platinum Medal",ear1="Moonshade Earring",ear2="Lethargy earring +2",
-        body="Nyame Mail",hands="Nyame gauntlets",ring1="Sroda Ring",ring2="Epaminondas's Ring",
+        body="Nyame Mail",hands="Atrophy gloves +4",ring1="Sroda Ring",ring2="Epaminondas's Ring",
         back=gear.CapeSavage,waist="Sailfi belt +1",legs="Nyame Flanchard",feet="Lethargy houseaux +3"}
 		
 	sets.precast.WS['Knights of Round'] = {ammo="Coiste Bodhar",
@@ -153,7 +153,7 @@ function init_gear_sets()
 		
 	sets.precast.WS['Black Halo'] = {ammo="Coiste Bodhar",
         head="Vitiation chapeau +4",neck="Republican Platinum Medal",ear1="Moonshade Earring",ear2="Lethargy earring +2",
-        body="Nyame Mail",hands="Nyame gauntlets",ring1="Sroda Ring",ring2="Epaminondas's Ring",
+        body="Nyame Mail",hands="Atrophy gloves +4",ring1="Sroda Ring",ring2="Epaminondas's Ring",
         back=gear.CapeSavage,waist="Sailfi belt +1",legs="Nyame Flanchard",feet="Lethargy houseaux +3"}
 		--1068 Acc
 		--1053 with Ammurapi
@@ -202,7 +202,7 @@ function init_gear_sets()
 		back = "Ghostfyre Cape", waist = "Embla sash", legs = "Telchine Braconi",feet = "Lethargy houseaux +3" }
 		
 	sets.midcast.Phalanx = set_combine(sets.midcast['Enhancing Magic'], {main="Sakpata's sword", 
-		head=gear.HeadPhalanx,
+		head=gear.PhalanxHeadChironic,
 		ear1="Odnowa earring +1",
 		ear2="Lethargy earring +2",
 		body=gear.PhalanxBodyChironic,
@@ -212,7 +212,7 @@ function init_gear_sets()
 		back="Ghostfyre cape",
 		waist="Embla sash",
 		legs=gear.LegsPhalanx,
-		feet=gear.FeetPhalanx})
+		feet=gear.PhalanxFeetChironic})
 
     sets.midcast.Refresh = set_combine(sets.midcast['Enhancing Magic'],{
 		head="Amalric coif +1",

@@ -230,20 +230,29 @@ function init_gear_sets()
     -- Engaged sets
     --------------------------------------
 
-    sets.engaged = {ammo="Paeapua",
-        head="Felistris Mask",neck="Asperity Necklace",ear1="Suppanomimi",ear2="Brutal Earring",
-        body="Mes'yohi Haubergeon",hands="Xaddi Gauntlets",ring1="Oneiros Ring",ring2="Epona's Ring",
-        back="Atheling Mantle",waist="Patentia Sash",legs="Xaddi Cuisses",feet="Whirlpool Greaves"}
+    sets.engaged = {ammo="Coiste Bodhar",
+        head="Malignance chapeau",neck="Ainia collar",ear1="Sherida Earring",ear2="Eabani Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Reiki Yotai",legs="Malignance tights",feet="Malignance boots"}
+		
+	sets.engaged.DW = {ammo="Coiste Bodhar",
+        head="Malignance chapeau",neck="Ainia collar",ear1="Sherida Earring",ear2="Eabani Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Reiki Yotai",legs="Malignance tights",feet="Malignance boots"}
 
-    sets.engaged.Acc = {ammo="Jukukik Feather",
-        head="Yaoyotl Helm",neck="Ziel Charm",ear1="Heartseeker Earring",ear2="Dudgeon Earring",
-        body="Mes'yohi Haubergeon",hands="Buremte Gloves",ring1="Mars's Ring",ring2="Oneiros Annulet",
-        back="Letalis Mantle",waist="Hurch'lan Sash",legs="Skadi's Chausses +1",feet="Whirlpool Greaves"}
+    sets.engaged.Acc = sets.engaged
+		
+	sets.engaged.Hybrid = {head="Malignance chapeau",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Telos Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Engraved belt",legs="Malignance tights",feet="Malignance boots"}
+		
+	sets.engaged.Hybrid.DW = {head="Malignance chapeau",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Eabani Earring",
+        body="Malignance tabard",hands="Malignance gloves",ring1="Hetairoi Ring",ring2="Gere Ring",
+        back="Null shawl",waist="Reiki Yotai",legs="Malignance tights",feet="Malignance boots"}
 
-    sets.engaged.Killer = set_combine(sets.engaged, {body="Ferine Gausape +2",waist="Cetl Belt"})
-    sets.engaged.Killer.Acc = set_combine(sets.engaged.Acc, {body="Ferine Gausape +2",waist="Cetl Belt"})
-    
-    
+    sets.engaged.Killer = set_combine(sets.engaged, {})
+    sets.engaged.Killer.Acc = set_combine(sets.engaged.Acc, {})
+	
     -- EXAMPLE SETS WITH PET MODES
     --[[
     sets.engaged.PetStance = {}
