@@ -87,7 +87,7 @@ function init_gear_sets()
         legs="Hesychast's Hose +3",feet="Anchorite's Gaiters +4"}
 
     sets.precast.JA['Chakra'] = {--ammo="Iron Gobbet",
-        head="Genmei Kabuto",neck="Unmoving Collar +1",ear1="Tuisto earring",
+        head="Null Masque",neck="Unmoving Collar +1",ear1="Tuisto earring",
         body="Anchorite's Cyclas +2",hands="Hesychast's Gloves +3",ring1="Niqmaddu Ring",ring2="Gelatinous Ring +1",
         back="Moonlight Cape",waist="Caudata Belt",legs="Kendatsuba Hakama +1",feet="Bhikku Gaiters +3"}
 
@@ -265,10 +265,10 @@ function init_gear_sets()
         body="Malignance Tabard",hands="Malignance Gloves",ring1="Sheltered Ring",ring2="Defending Ring",
         back="Moonlight Cape",waist="Engraved Belt",legs="Malignance Tights",feet="Hermes' Sandals"}
 		
-	sets.idle.MDB = {ammo="Staunch Tathlum +1",
-        head="Malignance chapeau",neck="Loricate Torque +1",ear1="Eabani Earring",ear2="Sanare Earring",
-        body="Malignance tabard",hands="Mpaca's Gloves",ring1="Murky Ring",ring2="Defending Ring",
-        back="Moonlight Cape",waist="Engraved Belt",legs="Mpaca's hose",feet="Mpaca's boots"}
+	sets.idle.MDB = {ammo="Staunch Tathlum +1",																--3
+        head="Null masque",neck="Loricate Torque +1",ear1="Eabani Earring",ear2="Sanare Earring",			--10, 6
+        body="Mpaca's doublet",hands="Mpaca's Gloves",ring1="Murky Ring",ring2="Defending Ring",			--10, 8, 10, 10
+        back="Moonlight Cape",waist="Engraved Belt",legs="Mpaca's hose",feet="Mpaca's boots"}				--6, 0, 9, 6
 
     sets.idle.Town = sets.idle
     
@@ -410,7 +410,7 @@ function init_gear_sets()
 	-- Quick sets for post-precast adjustments, listed here so that the gear can be Validated.
     sets.impetus_body = {body="Bhikku Cyclas +3"}
 	sets.boost = {waist="Ask Sash"}
-	sets.hoxne =  {ammo="Hoxne Ampulla"}
+	sets.hoxne = {ammo="Hoxne Ampulla"}
 	sets.footwork_kick_feet = {feet="Anchorite's Gaiters +4"}
 	
 end

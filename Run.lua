@@ -108,7 +108,7 @@ function init_gear_sets()
 
 	-- Weaponskill sets
 	
-	sets.precast.WS = {ammo="Knobkierre",
+	sets.precast.WS = {ammo="Knobkierrie",
         head="Nyame Helm",neck="Republican platinum medal", left_ear="Sherida Earring",right_ear="Moonshade Earring",
 		body="Nyame Mail",hands="Nyame gauntlets",left_ring="Regal Ring",right_ring="Epaminondas's Ring",
 		back="Null shawl",waist="Sailfi belt +1", legs="Nyame Flanchard", feet="Nyame sollerets"}
@@ -140,7 +140,7 @@ function init_gear_sets()
 	--
     sets.midcast.FastRecast = set_combine(sets.precast.FC, {ammo="Staunch tathlum +1",ring1="Defending Ring",ring2="Murky ring",feet="Erilaz greaves +3"})
     sets.midcast['Enhancing Magic'] = {
-			head="Erilaz galea +3",neck="Incanter's Torque", left_ear="Mimir Earring",right_ear="Andoaa Earring",
+			head="Erilaz galea +3",neck="Hoxne Torque", left_ear="Mimir Earring",right_ear="Andoaa Earring",
 			body="Nyame mail",hands="Runeist Mitons +3", left_ring="Defending Ring",right_ring="Murky Ring",
 			back=gear.CapeTank,waist="Olympus Sash", legs="Futhark trousers +3",feet="Erilaz greaves +3"}
 	
@@ -152,7 +152,7 @@ function init_gear_sets()
 			head="Futhark Bandeau +3",
 			neck="Hoxne torque",	--30
 			ear1="Mimir earring",	--10
-			ear2="Odnowa earring +1",
+			ear2="Andoaa earring",	--5
 			body=gear.PhalanxBodyTaeon,
 			hands=gear.PhalanxHandsTaeon,
 			left_ring="Defending Ring",
@@ -164,6 +164,11 @@ function init_gear_sets()
 		}
 	)
 	--388 base, 36 master, 16 merits 440, 60 from gear to cap
+	--417 + 45 gear, 462
+	
+	sets.midcast['Temper'] = {head="Erilaz galea +3",neck="Hoxne Torque", left_ear="Mimir Earring",right_ear="Andoaa Earring",
+			body="Nyame mail",hands="Runeist Mitons +3", left_ring="Stikini Ring +1",right_ring="Stikini Ring +1",
+			back=gear.CapeTank,waist="Olympus Sash", legs="Carmine cuisses +1",feet="Erilaz greaves +3"}
 		
     sets.midcast['Regen'] = set_combine(sets.midcast['Enhancing Magic'], {head="Runeist bandeau +3",body="Futhark coat +3",waist="Sroda belt"})
 	sets.midcast['Refresh'] = set_combine(sets.midcast['Enhancing Magic'], {waist="Gishdubar sash"})
@@ -197,12 +202,13 @@ function init_gear_sets()
 	-- Engaged sets
 	--------------------------------------
 
-    sets.engaged = {ammo="Seeth. Bomblet +1",
-		head="Adhemar Bonnet +1",neck="Ainia Collar",left_ear="Sherida Earring", right_ear="Telos Earring",
+    sets.engaged = {ammo="Coiste bodhar",
+		head="Adhemar Bonnet +1",neck="Null loop",left_ear="Sherida Earring", right_ear="Telos Earring",
 		body="Ashera Harness", hands="Adhemar Wrist. +1",left_ring="Epona's Ring", right_ring="Niqmaddu Ring",
 		back="Null shawl",	legs="Samnuha Tights",waist="Sailfi Belt +1",
 		feet={ name="Herculean Boots", augments={'Accuracy+26','"Triple Atk."+4','DEX+9','Attack+1',}} 
     }
+	--ainia collar
     
 	sets.engaged.TankMagic = {ammo="Staunch Tathlum +1",																--3
 		head="Nyame Helm",neck="Loricate Torque +1", left_ear="Sherida Earring",right_ear="Erilaz Earring +1",			--7, 6, 0, 0
@@ -218,7 +224,7 @@ function init_gear_sets()
 		
 	sets.engaged.Hybrid = {ammo="Seeth. Bomblet +1",
 		head="Adhemar Bonnet +1",neck="Loricate torque +1",left_ear="Sherida Earring", right_ear="Brutal Earring",
-		body="Adhemar Jacket +1", hands="Adhemar Wrist. +1",left_ring="Defending Ring", right_ring="Hetairoi Ring",
+		body="Adhemar Jacket +1", hands="Adhemar Wrist. +1",left_ring="Murky Ring", right_ring="Hetairoi Ring",
 		back="Moonlight cape",	legs="Samnuha Tights",waist="Sailfi Belt +1",
 		feet={ name="Herculean Boots", augments={'Accuracy+26','"Triple Atk."+4','DEX+9','Attack+1',}} 
     }

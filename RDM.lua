@@ -192,9 +192,9 @@ function init_gear_sets()
 		
 	sets.midcast.EnhancingSkill = {main="Pukulatmuj +1",														--11
 		head="Befouled Crown",neck="Hoxne Torque",ear1="Mimir Earring",ear2="Andoaa Earring",					--16, 30, 10, 5
-		body="Vitiation tabard +4",hands="Vitiation Gloves +4",ring1="Stikini Ring +1",ring2="Stikini Ring +1",		--23, 24, 8, 8
+		body="Vitiation tabard +4",hands="Vitiation Gloves +4",ring1="Stikini Ring +1",ring2="Stikini Ring +1",	--23, 24, 8, 8
 		back="Ghostfyre Cape",waist="Olympus Sash",legs="Atrophy Tights +4",feet="Lethargy Houseaux +3"}		--10, 5, 22, 35
-		-- + 207 skill   + 420 base/merits  456 master = 663 before master levels      681 currently
+		-- + 207 skill   + 420 base/merits  456 master = 663 before master levels      686 currently
 		
 	sets.midcast['Enhancing Magic'] = {sub = "Ammurapi shield", ammo="Staunch tathlum +1",
 		head = "Telchine cap", neck = "Duelist's torque +2", ear1 = "Mimir earring", ear2 = "Lethargy earring +2",
@@ -224,17 +224,17 @@ function init_gear_sets()
 	
 	sets.midcast['Aquaveil'] = {sub="Sacro Bulwark",ammo="Staunch tathlum +1", 					        		--0, 7, 11
         head="Amalric coif +1",neck="Loricate torque +1",ear1="Etiolation Earring",ear2="Odnowa Earring +1",  	--0, 5, 0, 0
-        body="Rosette jaseran +1",hands="Amalric gages +1",ring1="Freke Ring",ring2="Defending Ring",      	  	--25, 11, 10, 0
+        body="Rosette jaseran +1",hands="Amalric gages +1",ring1="Freke Ring",ring2="Murky Ring",      	  		--25, 11, 10, 3
         back="Fi follet cape +1",waist="Emphatikos rope",legs="Shedir Seraweels",feet="Amalric nails +1"}	  	--5, 12, 0, 16
-		--102/102 SIRD     HQ body + Khun earring or Fi Follet OR cape to cap, both is 1 short of dropping hands for Regal for +2
+		--105/102 SIRD     HQ body + Khun earring or Fi Follet OR cape to cap, both is 1 short of dropping hands for Regal for +2
     
     sets.midcast['Enfeebling Magic'] = {main="Contemplator +1",sub="Enki strap",ammo="Regal gem",				--20
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",	--27, 0, 0, 0
         body="Lethargy Sayon +3",hands="Lethargy Gantherots +3",ring1="Stikini ring +1",ring2="Kishar ring",	--0, 29, 8, 0
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}			--0, 14, 0 , 16
+        back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}			--0, 14, 0 , 17
 		-- 610/625 to cap     base 440 merits 476 master														--114=590
 		-- need 48 with master, earring 10, af body 2, obstinate sash 1 short 17 w/o MLs  15 more for Frazzle
-		-- Aminon 468 Mnd    439 mnd,  79 from cap
+		-- Aminon 468 Mnd   518 target   442 mnd,  76 from cap    +55 gainmnd
 		
 	sets.midcast.EnfeeblingDuration = set_combine(sets.midcast['Enfeebling Magic'], {hands = "Regal cuffs", feet="Lethargy houseaux +3"})
 		
@@ -256,6 +256,8 @@ function init_gear_sets()
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",		--26, 0, 0, 0
         body="Lethargy Sayon +3",hands="Regal cuffs",ring1="Stikini ring +1",ring2="Kishar ring",					--0, 0, 8, 0
         back=gear.CapeEnf,waist="Obstinate sash",legs="Lethargy fuseau +3",feet="Vitiation boots +4"}				--0, 7, 0 , 16
+		--583 skill  432 mnd
+		
 		
 	sets.midcast['Enfeebling Magic'].OA = sets.midcast['Enfeebling Magic']
 

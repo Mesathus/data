@@ -109,7 +109,7 @@ function init_gear_sets()
     sets.precast.JA['Collaborator'] = {head="Skulker's Bonnet +3"}
     sets.precast.JA['Accomplice'] = {head="Skulker's Bonnet +3"}
     sets.precast.JA['Flee'] = {feet="Pillager's Poulaines +4"}
-    sets.precast.JA['Hide'] = {body="Pillager's Vest +3"}
+    sets.precast.JA['Hide'] = {body="Pillager's Vest +4"}
     sets.precast.JA['Conspirator'] = {body="Skulker's Vest +3"}
     sets.precast.JA['Steal'] = {ammo="Barathrum",neck="Pentalagus Charm",hands="Thief's Kote",legs="Assassin's Culottes",feet="Pillager's Poulaines +4"}
     sets.precast.JA['Despoil'] = {legs="Skulker's Culottes +3",feet="Skulker's Poulaines +3"}
@@ -181,8 +181,8 @@ function init_gear_sets()
     sets.precast.WS['Exenterator'] = set_combine(sets.precast.WS, {ear1="Sherida earring",hands="Adhemar wristbands +1",body="Plunderer's vest +3",legs="Meghanada chausses +2",feet="Plunderer's poulaines +4"})
     sets.precast.WS['Exenterator'].Acc = set_combine(sets.precast.WS['Exenterator'], {})
     sets.precast.WS['Exenterator'].Mod = set_combine(sets.precast.WS['Exenterator'])
-    sets.precast.WS['Exenterator'].SA = set_combine(sets.precast.WS['Exenterator'].Mod, {ammo="Yetshila +1",body="Pillager's Vest +3"})
-    sets.precast.WS['Exenterator'].TA = set_combine(sets.precast.WS['Exenterator'].Mod, {ammo="Yetshila +1",body="Pillager's Vest +3"})
+    sets.precast.WS['Exenterator'].SA = set_combine(sets.precast.WS['Exenterator'].Mod, {ammo="Yetshila +1",body="Pillager's Vest +4"})
+    sets.precast.WS['Exenterator'].TA = set_combine(sets.precast.WS['Exenterator'].Mod, {ammo="Yetshila +1",body="Pillager's Vest +4"})
     sets.precast.WS['Exenterator'].SATA = set_combine(sets.precast.WS['Exenterator'].Mod, {ammo="Yetshila +1"})
 
     sets.precast.WS['Dancing Edge'] = set_combine(sets.precast.WS, {})
@@ -275,16 +275,16 @@ function init_gear_sets()
 	
 	sets.precast.WS['Raging Fists'] = {ammo="Seething bomblet +1",
 		head="Skulker's Bonnet +3", neck="Assassin's gorget +2", ear1="Sherida Earring", ear2="Moonshade Earring",
-		body="Gleti's Cuirass", hands="Adhemar wristbands +1", ring1="Regal Ring", ring2="Gere ring",
+		body="Gleti's Cuirass", hands="Adhemar wristbands +1", ring1="Epona's Ring", ring2="Gere ring",
 		back={ name="Toutatis's Cape", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%'}},
-		legs="Pillager's culottes +3", feet="Plunderer's poulaines +4"
+		waist="Sailfi belt +1",legs="Pillager's culottes +4", feet="Plunderer's poulaines +4"
 		}
 		
 	sets.precast.WS['Tornado Kick'] = {ammo="Seething bomblet +1",
 		head="Skulker's Bonnet +3", neck="Assassin's gorget +2", ear1="Sherida Earring", ear2="Moonshade Earring",
-		body="Gleti's Cuirass", hands="Adhemar wristbands +1", ring1="Regal Ring", ring2="Gere ring",
+		body="Gleti's Cuirass", hands="Adhemar wristbands +1", ring1="Epona's Ring", ring2="Gere ring",
 		back={ name="Toutatis's Cape", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%'}},
-		legs="Pillager's culottes +3", feet="Plunderer's poulaines +4"
+		waist="Sailfi belt +1",legs="Pillager's culottes +4", feet="Plunderer's poulaines +4"
 		}
 		
 	sets.precast.WS['Shining Blade'] = {ammo="Ghastly Tathlum +1",
@@ -420,7 +420,7 @@ function init_gear_sets()
     sets.idle.Town = {
         neck="Tanner's torque",
         body="Tanner's smock",hands="Tanner's gloves",ring1="Orvail Ring +1",
-        back="Shadow Mantle",waist="Tanner's belt",legs="Pillager's Culottes +3",feet="Pillager's Poulaines +4"}
+        back="Shadow Mantle",waist="Tanner's belt",legs="Pillager's culottes +4",feet="Pillager's Poulaines +4"}
 		
 	sets.idle.Town.STP = set_combine(sets.idle.Town, {hands="Tanner's cuffs"})
 
@@ -474,28 +474,28 @@ function init_gear_sets()
     sets.engaged = {ammo="Seething Bomblet +1",
         head="Adhemar bonnet +1",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Suppanomimi",
         body="Adhemar jacket +1",hands="Adhemar Wristbands +1",ring1="Lehko Habhoka's ring",ring2="Gere Ring",
-        back=gear.CapeSTP, waist="Reiki Yotai",legs="Pillager's Culottes +3",
+        back=gear.CapeSTP, waist="Reiki Yotai",legs="Pillager's culottes +4",
 		feet={name="Taeon boots",augments={'Accuracy+20 Attack+20','"Dual Wield"+4','Crit. hit damage +2%'}}}
 	
 	-- Blurred Knife 37%	
 	sets.engaged.DW2 = {ammo="Seething Bomblet +1",
         head="Adhemar bonnet +1",neck="Assassin's gorget +2",ear1="Eabani Earring",ear2="Suppanomimi",			--0, 0, 4, 5
         body="Adhemar jacket +1",hands="Pillager's armlets +3",ring1="Lehko Habhoka's ring",ring2="Gere Ring",	--6, 5, 0, 0
-        back=gear.CapeSTP, waist="Reiki Yotai",legs="Pillager's Culottes +3",									--0, 7, 0
+        back=gear.CapeSTP, waist="Reiki Yotai",legs="Pillager's culottes +4",									--0, 7, 0
 		feet={name="Taeon boots",augments={'Accuracy+20 Attack+20','"Dual Wield"+4','Crit. hit damage +2%'}}}	--8
 		-- 35% DW  taeon boots aug 1%
 		
     sets.engaged.Acc = {ammo="Yamarang",
         head="Pillager's Bonnet +4",neck="Loricate torque +1",ear1="Dignitary's Earring",ear2="Telos earring",
         body="Meghanada cuirie +2",hands="Adhemar Wristbands +1",ring1="Regal Ring",ring2="Gere Ring",
-        back=gear.CapeSTP,waist="Reiki Yotai",legs="Pillager's Culottes +3",feet="Plunderer's poulaines +4"}
+        back=gear.CapeSTP,waist="Reiki Yotai",legs="Pillager's culottes +4",feet="Plunderer's poulaines +4"}
         
     -- Mod set for trivial mobs (Skadi+1)
     sets.engaged.TA = {ammo="Yetshila +1",
         head="Skulker's Bonnet +3",neck="Assassin's gorget +2",ear1="Odr Earring",ear2="Skulker's earring +2",									--6, 4, 0, 5
         body="Adhemar jacket +1",hands="Adhemar Wristbands +1",ring1="Lehko Habhoka's ring",ring2="Gere Ring",									--4, 4, 0, 5
         back={ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Crit.hit rate+10','Phys. dmg. taken-10%'}},			--0
-		waist="Chiner's Belt +1",legs="Pillager's culottes +3",feet="Plunderer's poulaines +4"}													--2, 5, 5
+		waist="Chiner's Belt +1",legs="Pillager's culottes +4",feet="Plunderer's poulaines +4"}													--2, 5, 5
 		-- 19% base + 40% gear    41% TA damage    22% crit rate    22% base + 11% gear crit damage
 		
 	sets.engaged.Hybrid = {ammo="Yamarang",
@@ -510,7 +510,7 @@ function init_gear_sets()
         back=gear.CapeSTP,waist="Reiki Yotai",legs="Malignance tights",feet="Malignance boots"}
 		
 	sets.engaged.HybridSB = {ammo="Expeditious pinion",  															--7
-        head="Malignance chapeau",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Skulker's earring +2",  	--0,0,0|5,7
+        head="Skulker's Bonnet +3",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Skulker's earring +2",  	--0,0,0|5,7
         body="Malignance tabard",hands="Malignance gloves",ring1="Chirich Ring +1",ring2="Chirich Ring +1",  	   	--0,0,10,10
         back=gear.CapeSTP,waist="Reiki Yotai",legs="Gleti's breeches",feet="Volte spats"}  							--0,0,13,6  Mummu feet would be 9 SB 5 crit, less Str/Dex more Acc
 		--53 SB1 + 5 SB2    38 PDT     R30 Gleti's legs +5 SB, can drop ammo and be at 49 w/ Mummu,  new cursed feet are 3/4 SB better defense
@@ -560,16 +560,16 @@ function init_gear_sets()
     -- Mod set for trivial mobs (Thaumas)
     sets.engaged.TAcc = set_combine(sets.engaged.TA, {ammo="Yamarang",
 		head="Skulker's Bonnet +3",neck="Assassin's gorget +2",ear2="Telos Earring",
-		body="Pillager's vest +3", ring1="Gere Ring",ring2="Hetairoi Ring",
-		waist="Reiki Yotai", legs="Pillager's Culottes +3",feet="Plunderer's poulaines +4"})
+		body="Pillager's Vest +4", ring1="Gere Ring",ring2="Hetairoi Ring",
+		waist="Reiki Yotai", legs="Pillager's culottes +4",feet="Plunderer's poulaines +4"})
 
     -- Mod set for trivial mobs (CP)   
 
     sets.engaged.Evasion = {ammo="Yamarang",
         head="Malignance Chapeau",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Telos Earring",
-        body="Pillager's vest +3",hands="Turms Mittens +1",ring1="Moonlight Ring",ring2="Moonlight Ring",
+        body="Pillager's Vest +4",hands="Turms Mittens +1",ring1="Moonlight Ring",ring2="Moonlight Ring",
         back={ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Store TP"+10','Phys. dmg. taken-10%'}},
-		waist="Reiki Yotai",legs="Pillager's Culottes +3",feet="Turms Leggings +1"}
+		waist="Reiki Yotai",legs="Pillager's culottes +4",feet="Turms Leggings +1"}
     
 	
 	sets.buff.Doom = {

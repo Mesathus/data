@@ -96,9 +96,9 @@ function init_gear_sets()
     include('Sef-Gear.lua')
 	
     sets.Enmity = {
-        --Main="Burtgang", --18
+        --Main="Burtgang", --23
         Ammo="Sapience Orb", --2
-        Head="Loess Barbuta +1", --9~14
+        Head="Loess Barbuta +1", --19~24
         Neck="Moonlight Necklace", --15
         Ear2={name="Odnowa Earring +1",priority=110},
         Ear1="Cryptic Earring", --4
@@ -110,7 +110,7 @@ function init_gear_sets()
         Waist="Creed Baudrier", --5
         Legs={name="Souveran Diechlings +1",priority=162}, --9
         Feet="Eschite Greaves", --15
-    } --129~142     111~124 w/o Burt
+    } --144~157     121~134 w/o Burt
      
     sets.precast.JA['Invincible'] = set_combine(sets.Enmity, {legs="Caballarius breeches +3"})
     sets.precast.JA['Shield Bash'] = set_combine(sets.Enmity, {ear1="Knightly earring", hands="Caballarius gauntlets +3"})    --sub="Aegis", 
@@ -266,7 +266,7 @@ function init_gear_sets()
      
     sets.midcast.FastRecast = sets.precast.FC
     sets.midcast.Utsusemi = sets.Enmity
-    sets.midcast.Flash = sets.Enmity
+    sets.midcast.Flash = set_combine(sets.Enmity, {feet="Chevalier's Sabatons +3"})
     sets.midcast['Enhancing Magic'] = sets.Enmity
     sets.midcast.Reprisal = set_combine(sets.precast.FC, {body="Nyame Mail",hands="Nyame Gauntlets",legs="Nyame Flanchard",feet="Nyame Sollerets",ring1="Defending Ring",back=gear.PDTCape})
     sets.midcast.Crusade = sets.Enmity
