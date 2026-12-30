@@ -27,11 +27,11 @@ end
  
 -- Gear Modes
 function user_setup()
-    state.OffenseMode:options('Tank', 'Normal', 'LowAcc', 'MidAcc', 'HighAcc')
+    state.OffenseMode:options('Tank', 'Magic', 'Normal')
     state.HybridMode:options('Normal', 'HIGH', 'MID', 'LOW')
     state.WeaponskillMode:options('Normal', 'Acc')
-    state.CastingMode:options('Normal', 'SIRD', 'HPBAL', 'Aminon')    
-    state.IdleMode:options('Pulling', 'Normal', 'Aminon')  			--Ctrl 'F12'
+    state.CastingMode:options('Normal', 'SIRD', 'HPBAL', 'Aminon', 'Ongo')    
+    state.IdleMode:options('Pulling', 'Magic', 'Normal', 'Aminon')  			--Ctrl 'F12'
 	state.ShieldMode = M{'Duban','Aegis','Ochain','Srivatsa'}		--Alt F9
 	state.WeaponMode = M{'Burtgang', 'Naegling', 'Malignance','Excalibur','Club'}	--Alt F10
      
@@ -505,6 +505,38 @@ function init_gear_sets()
     sets.midcast.Crusade.Aminon = set_combine(sets.midcast.Aminon)
     sets.midcast.Utsusemi.Aminon = set_combine(sets.midcast.Aminon)
     sets.midcast['Blue Magic'].Aminon = set_combine(sets.midcast.Aminon)
+	
+    ------------------------------------------------------------------------------------------------
+    ------------------------------------------ Ongo Sets -------------------------------------------
+    ------------------------------------------------------------------------------------------------	
+	
+	sets.precast.FC.Ongo = set_combine(sets.precast.FC, {})
+	
+	sets.midcast.Ongo = {		
+		ammo="Thunder Sachet",
+		head="Sakpata's Helm",
+		neck="Warder's charm +1",
+		ear1={name="Odnowa Earring +1",priority=150},
+		ear2="Chevalier's earring +2",
+		body="Sakpata's Plate",
+		hands="Sakpata's Gauntlets",
+		ring1="Shadow Ring",
+		ring2="Apeile Ring +1",
+		back="Moonlight cape",
+		waist="Null belt",
+		legs="Sakpata's Cuisses",
+		feet="Chevalier's sabatons +3"
+	}	
+	
+	sets.midcast.Flash.Ongo = sets.midcast.Flash
+	
+	sets.midcast.Cure.Ongo = set_combine(sets.midcast.Ongo, {head="Sakpata's helm", ear2="Chevalier's earring +2", waist="Sroda belt"})
+    sets.midcast.Phalanx.Ongo = set_combine(sets.midcast.Phalanx)
+    sets.midcast.Reprisal.Ongo = set_combine(sets.midcast.Reprisal)
+    sets.midcast.Crusade.Ongo = set_combine(sets.midcast.Crusade)
+    sets.midcast.Utsusemi.Ongo = set_combine(sets.midcast.Ongo)
+    sets.midcast['Blue Magic'].Ongo = set_combine(sets.midcast.Ongo)	
+	
      
     ------------------------------------------------------------------------------------------------
     ----------------------------------------- Idle Sets --------------------------------------------
@@ -556,6 +588,22 @@ function init_gear_sets()
 		-- ring2="Gelatinous Ring +1",
 		back=gear.PDTCape,
 		waist="Carrier's Sash",
+		legs="Sakpata's Cuisses",
+		feet="Sakpata's Leggings"
+	}
+	
+	sets.idle.Magic = {		
+		ammo="Thunder Sachet",
+		head="Sakpata's Helm",
+		neck="Warder's charm +1",
+		ear1={name="Tuisto Earring",priority=150},
+		ear2="Chevalier's earring +2",
+		body="Sakpata's Plate",
+		hands="Sakpata's Gauntlets",
+		ring1="Shadow Ring",
+		ring2="Apeile Ring +1",
+		back="Moonlight cape",
+		waist="Null belt",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings"
 	}
@@ -643,6 +691,8 @@ function init_gear_sets()
         -- Ring2="Chirich Ring +1",
         -- back={ name="Rudianos's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Dbl.Atk."+10',}}
 	-- }
+	
+	sets.engaged.Magic = sets.idle.Magic
 	
 	sets.engaged = {
         ammo="Eluder's Sachet",

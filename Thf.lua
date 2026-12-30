@@ -111,9 +111,9 @@ function init_gear_sets()
     sets.precast.JA['Flee'] = {feet="Pillager's Poulaines +4"}
     sets.precast.JA['Hide'] = {body="Pillager's Vest +4"}
     sets.precast.JA['Conspirator'] = {body="Skulker's Vest +3"}
-    sets.precast.JA['Steal'] = {ammo="Barathrum",neck="Pentalagus Charm",hands="Thief's Kote",legs="Assassin's Culottes",feet="Pillager's Poulaines +4"}
+    sets.precast.JA['Steal'] = {ammo="Barathrum",head="Plunderer's bonnet +4",neck="Pentalagus Charm",hands="Thief's Kote",legs="Assassin's Culottes",feet="Pillager's Poulaines +4"}
     sets.precast.JA['Despoil'] = {legs="Skulker's Culottes +3",feet="Skulker's Poulaines +3"}
-    sets.precast.JA['Perfect Dodge'] = {hands="Plunderer's Armlets +3"}
+    sets.precast.JA['Perfect Dodge'] = {hands="Plunderer's Armlets +4"}
     sets.precast.JA['Feint'] = {legs="Plunderer's Culottes +4"}
 	sets.precast.JA['Mug'] = {ammo="C. Palug Stone",
 		head="Skulker's Bonnet +3", neck="Asn. Gorget +2", ear1="Odr Earring", ear2="Skulker's earring +2",
@@ -128,11 +128,11 @@ function init_gear_sets()
     sets.precast.JA['Sneak Attack'] = sets.buff['Sneak Attack']
     sets.precast.JA['Trick Attack'] = sets.buff['Trick Attack']
 
-	sets.Enmity = {ammo="Sapience orb",																--2
-	head="Halitus helm", neck="Unmoving collar +1", ear1="Trux earring", ear2="Cryptic earring",	--8, 10, 5, 4
-	body="Plunderer's vest +3", hands="Kurys gloves", ring2="Supershear Ring",						--30, 9, 5
-	waist="Goading belt", legs="Obatala subligar", feet="Ahosi leggings"							--3, 5, 7
-	} --88 enmity
+	sets.Enmity = {ammo="Sapience orb",																	--2
+	head="Halitus helm", neck="Unmoving collar +1", ear1="Trux earring", ear2="Cryptic earring",		--8, 10, 5, 4
+	body="Plunderer's vest +4", hands="Kurys gloves", ring1="Eihwaz ring", ring2="Supershear Ring",		--30, 9, 5, 5
+	waist="Goading belt", legs="Obatala subligar", feet="Ahosi leggings"								--3, 5, 7
+	} --93 enmity
 	
 
     -- Waltz set (chr and vit)
@@ -178,7 +178,7 @@ function init_gear_sets()
     sets.precast.WS.Acc = set_combine(sets.precast.WS, {})
 
     -- Specific weaponskill sets.  Uses the base set if an appropriate WSMod version isn't found.
-    sets.precast.WS['Exenterator'] = set_combine(sets.precast.WS, {ear1="Sherida earring",hands="Adhemar wristbands +1",body="Plunderer's vest +3",legs="Meghanada chausses +2",feet="Plunderer's poulaines +4"})
+    sets.precast.WS['Exenterator'] = set_combine(sets.precast.WS, {ear1="Sherida earring",hands="Adhemar wristbands +1",body="Plunderer's vest +4",legs="Meghanada chausses +2",feet="Plunderer's poulaines +4"})
     sets.precast.WS['Exenterator'].Acc = set_combine(sets.precast.WS['Exenterator'], {})
     sets.precast.WS['Exenterator'].Mod = set_combine(sets.precast.WS['Exenterator'])
     sets.precast.WS['Exenterator'].SA = set_combine(sets.precast.WS['Exenterator'].Mod, {ammo="Yetshila +1",body="Pillager's Vest +4"})
@@ -194,7 +194,7 @@ function init_gear_sets()
 
     sets.precast.WS['Evisceration'] = set_combine(sets.precast.WS, {ammo = "Yetshila +1",								--2
 		head="Skulker's bonnet +3",ear1="Odr earring",ear2="Skulker's earring +2",										--0, 0, 5, 0
-        body ="Plunderer's vest +3",hands="Gleti's Gauntlets",ring1="Lehko Habhoka's ring",ring2="Mummu Ring",			--5, 6, 10, 3
+        body ="Plunderer's vest +4",hands="Gleti's Gauntlets",ring1="Lehko Habhoka's ring",ring2="Mummu Ring",			--5, 6, 10, 3
 		back={ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Crit.hit rate+10'}},		--10, 0, 7, 4
 		legs="Gleti's breeches",feet="Gleti's Boots"})																	--52%
     sets.precast.WS['Evisceration'].Acc = set_combine(sets.precast.WS['Evisceration'], {head="Skulker's bonnet +3",
@@ -210,31 +210,31 @@ function init_gear_sets()
     sets.precast.WS["Rudra's Storm"].Acc = set_combine(sets.precast.WS["Rudra's Storm"], {body="Gleti's Cuirass", legs="Gleti's breeches"})
     sets.precast.WS["Rudra's Storm"].Mod = set_combine(sets.precast.WS["Rudra's Storm"], {})
     sets.precast.WS["Rudra's Storm"].SA = set_combine(sets.precast.WS["Rudra's Storm"].Mod, {ammo = "Yetshila +1"})
-    sets.precast.WS["Rudra's Storm"].TA = set_combine(sets.precast.WS["Rudra's Storm"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
-    sets.precast.WS["Rudra's Storm"].SATA = set_combine(sets.precast.WS["Rudra's Storm"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
+    sets.precast.WS["Rudra's Storm"].TA = set_combine(sets.precast.WS["Rudra's Storm"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
+    sets.precast.WS["Rudra's Storm"].SATA = set_combine(sets.precast.WS["Rudra's Storm"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
 
     sets.precast.WS["Shark Bite"] = set_combine(sets.precast.WS, {head="Pillager's Bonnet +4",neck="Assassin's gorget +2",ring2="Epaminondas's Ring",waist="Kentarch belt +1"})
     sets.precast.WS['Shark Bite'].Acc = set_combine(sets.precast.WS['Shark Bite'], {body="Gleti's Cuirass", legs="Gleti's breeches"})
     sets.precast.WS['Shark Bite'].Mod = set_combine(sets.precast.WS['Shark Bite'], {})
     sets.precast.WS['Shark Bite'].SA = set_combine(sets.precast.WS['Shark Bite'].Mod, {ammo = "Yetshila +1"})
-    sets.precast.WS['Shark Bite'].TA = set_combine(sets.precast.WS['Shark Bite'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
-    sets.precast.WS['Shark Bite'].SATA = set_combine(sets.precast.WS['Shark Bite'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
+    sets.precast.WS['Shark Bite'].TA = set_combine(sets.precast.WS['Shark Bite'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
+    sets.precast.WS['Shark Bite'].SATA = set_combine(sets.precast.WS['Shark Bite'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
 
     sets.precast.WS['Mandalic Stab'] = set_combine(sets.precast.WS, {head="Pillager's Bonnet +4",neck="Assassin's gorget +2", 
 																	ear1="Odr earring",ring2="Epaminondas's Ring",waist="Kentarch belt +1"})
     sets.precast.WS['Mandalic Stab'].Acc = set_combine(sets.precast.WS['Mandalic Stab'], {body="Gleti's Cuirass", legs="Gleti's breeches"})
     sets.precast.WS['Mandalic Stab'].Mod = set_combine(sets.precast.WS['Mandalic Stab'], {})
     sets.precast.WS['Mandalic Stab'].SA = set_combine(sets.precast.WS['Mandalic Stab'].Mod, {ammo = "Yetshila +1"})
-    sets.precast.WS['Mandalic Stab'].TA = set_combine(sets.precast.WS['Mandalic Stab'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
-    sets.precast.WS['Mandalic Stab'].SATA = set_combine(sets.precast.WS['Mandalic Stab'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
+    sets.precast.WS['Mandalic Stab'].TA = set_combine(sets.precast.WS['Mandalic Stab'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
+    sets.precast.WS['Mandalic Stab'].SATA = set_combine(sets.precast.WS['Mandalic Stab'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
 	
 	sets.precast.WS["Ruthless Stroke"] = set_combine(sets.precast.WS, {head="Pillager's Bonnet +4",neck="Assassin's gorget +2", ear1="Odr earring",
 																	ring2="Epaminondas's Ring",waist="Kentarch belt +1"})
     sets.precast.WS["Ruthless Stroke"].Acc = set_combine(sets.precast.WS["Ruthless Stroke"], {body="Gleti's Cuirass", legs="Gleti's breeches"})
     sets.precast.WS["Ruthless Stroke"].Mod = set_combine(sets.precast.WS["Ruthless Stroke"], {})
     sets.precast.WS["Ruthless Stroke"].SA = set_combine(sets.precast.WS["Ruthless Stroke"].Mod, {ammo = "Yetshila +1"})
-    sets.precast.WS["Ruthless Stroke"].TA = set_combine(sets.precast.WS["Ruthless Stroke"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
-    sets.precast.WS["Ruthless Stroke"].SATA = set_combine(sets.precast.WS["Ruthless Stroke"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})	
+    sets.precast.WS["Ruthless Stroke"].TA = set_combine(sets.precast.WS["Ruthless Stroke"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
+    sets.precast.WS["Ruthless Stroke"].SATA = set_combine(sets.precast.WS["Ruthless Stroke"].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})	
 	
 	sets.precast.WS['Savage Blade'] = set_combine(sets.precast.WS, {ammo="Seething bomblet +1",
 																	head="Nyame Helm",neck="Republican Platinum Medal",
@@ -244,12 +244,12 @@ function init_gear_sets()
 	sets.precast.WS['Savage Blade'].Acc = set_combine(sets.precast.WS['Savage Blade'], {body="Gleti's Cuirass", legs="Gleti's breeches"})
 	sets.precast.WS['Savage Blade'].Mod = set_combine(sets.precast.WS['Savage Blade'], {ear1="Sherida earring"})
 	sets.precast.WS['Savage Blade'].SA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1"})
-    sets.precast.WS['Savage Blade'].TA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
+    sets.precast.WS['Savage Blade'].TA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
 	
 	sets.precast.WS['Judgment'] = set_combine(sets.precast.WS['Savage Blade'], {})
 	sets.precast.WS['Judgment'].Mod = set_combine(sets.precast.WS['Savage Blade'], {ear1="Sherida earring"})
-	sets.precast.WS['Judgment'].SA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
-    sets.precast.WS['Judgment'].TA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +3"})
+	sets.precast.WS['Judgment'].SA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
+    sets.precast.WS['Judgment'].TA = set_combine(sets.precast.WS['Savage Blade'].Mod, {ammo = "Yetshila +1",body="Plunderer's vest +4"})
 
 	
 	sets.precast.WS['Asuran Fists'] = set_combine(sets.precast.WS, {ammo="Seething bomblet +1",
@@ -542,7 +542,7 @@ function init_gear_sets()
 		
 	
 		
-	sets.engaged.Farm = set_combine(sets.engaged.Hybrid, {hands="Plunderer's Armlets +3", ring1="Hetairoi Ring",ring2="Gere ring"})
+	sets.engaged.Farm = set_combine(sets.engaged.Hybrid, {hands="Plunderer's Armlets +4", ring1="Hetairoi Ring",ring2="Gere ring"})
 		
 	sets.engaged.Tank = {ammo="Yamarang",
         head="Malignance chapeau",neck="Assassin's gorget +2",ear1="Sherida Earring",ear2="Telos Earring",
@@ -552,7 +552,7 @@ function init_gear_sets()
 		
 	sets.engaged.Crit = {ammo="Yetshila +1",																				--2
 		head="Adhemar Bonnet +1", neck="Assassin's Gorget +2",  ear1="Odr Earring",ear2="Sherida Earring",					--2, 0, 5, 0
-		body="Plunderer's Vest +3", hands="Mummu Wrists +2", left_ring="Lehko Habhoka's ring", right_ring="Mummu Ring",		--5, 6, 10, 3
+		body="Plunderer's vest +4", hands="Mummu Wrists +2", left_ring="Lehko Habhoka's ring", right_ring="Mummu Ring",		--5, 6, 10, 3
 		back=gear.CapeCrit,	waist="Kentarch Belt +1", legs="Skulker's Culottes +3",feet="Adhe. Gamashes +1"}				--10, 0, 7, 6
 		-- 56% crit  Gleti's knife is 5 more, plus up to 25% base gives 81/86% crit  Gleti's head/feet 5/4    Gleti hands same as Mummu, swap ring to Hetaroi
 	

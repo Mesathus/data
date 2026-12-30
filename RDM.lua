@@ -28,7 +28,7 @@ function user_setup()
     state.CastingMode:options('Normal', 'Resistant', 'Burst', 'BurstResistant', 'OA', 'Duration')  --Ctrl + F11
 	state.WeaponskillMode:options('Normal', 'Acc')
     state.IdleMode:options('Normal', 'Refresh', 'DT', 'Aminon')
-	state.WeaponMode = M{'None', 'Maxentius', 'Naegling', 'Excalibur'}		--Alt F10
+	state.WeaponMode = M{'None', 'Maxentius', 'Naegling', 'Excalibur', 'Vitiation Sword'}		--Alt F10
 
     gear.CapeEnf = {name="Sucellos's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','Weapon skill damage +10%'}}
 	gear.CapeDW = {name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','"Dual Wield"+10','Phys. dmg. taken-10%'}}
@@ -89,7 +89,7 @@ function init_gear_sets()
     sets.precast.WS = {ammo="Coiste Bodhar",
         head="Vitiation chapeau +4",neck="Fotia gorget",ear1="Moonshade Earring",ear2="Ishvara Earring",
         body="Nyame Mail",hands="Atrophy gloves +4",ring1="Ilabrat Ring",ring2="Epaminondas's Ring",
-        back="",waist="Fotia belt",legs="Nyame Flanchard",feet="Lethargy houseaux +3"}
+        back=gear.CapeSavage,waist="Fotia belt",legs="Nyame Flanchard",feet="Lethargy houseaux +3"}
 	
 	sets.precast.WS.Acc = set_combine(sets.precast.WS, {})
 
@@ -203,7 +203,7 @@ function init_gear_sets()
 		
 	sets.midcast.Phalanx = set_combine(sets.midcast['Enhancing Magic'], {main="Sakpata's sword", 
 		head=gear.PhalanxHeadChironic,
-		ear1="Odnowa earring +1",
+		ear1="Mimir earring",
 		ear2="Lethargy earring +2",
 		body=gear.PhalanxBodyChironic,
 		hands=gear.PhalanxHandsChironic,
@@ -211,7 +211,7 @@ function init_gear_sets()
 		ring2="Murky ring",
 		back="Ghostfyre cape",
 		waist="Embla sash",
-		legs=gear.LegsPhalanx,
+		legs=gear.PhalanxLegsChironic,
 		feet=gear.PhalanxFeetChironic})
 
     sets.midcast.Refresh = set_combine(sets.midcast['Enhancing Magic'],{
@@ -243,13 +243,13 @@ function init_gear_sets()
 	sets.midcast['Enfeebling Magic'].Resistant = {main="Contemplator +1",sub="Enki strap",ammo="Regal gem",
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",
         body="Lethargy Sayon +3",hands="Lethargy Gantherots +3",ring1="Stikini ring +1",ring2="Stikini ring +1",
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Chironic hose",feet="Vitiation boots +4"}
+        back=gear.CapeEnf,waist="Obstinate sash",legs=gear.MAccLegsChironic,feet="Vitiation boots +4"}
 		--waist to obstinate sash at r22
 		
 	sets.midcast['Enfeebling Magic'].BurstResistant = {main="Contemplator +1",sub="Enki strap",range="Ullr",
         head="Vitiation chapeau +4",neck="Duelist's torque +2",ear1="Snotra Earring",ear2="Malignance Earring",
         body="Lethargy Sayon +3",hands="Lethargy Gantherots +3",ring1="Stikini ring +1",ring2="Stikini ring +1",
-        back=gear.CapeEnf,waist="Obstinate sash",legs="Chironic hose",feet="Vitiation boots +4"}
+        back=gear.CapeEnf,waist="Obstinate sash",legs=gear.MAccLegsChironic,feet="Vitiation boots +4"}
 		--waist to obstinate sash at r22
 	
 	sets.midcast['Enfeebling Magic'].Duration = {main="Contemplator +1",sub="Enki strap",ammo="Regal gem",			--20
@@ -292,7 +292,7 @@ function init_gear_sets()
 		--41 MBB1   16 MBB2
 		
 	sets.midcast['Elemental Magic'].OA = {ammo="Coiste Bodhar",
-		head="Welkin Crown", neck="Ainia Collar", ear1="Dedition Earring", ear2="Crep. Earring",
+		head="Welkin Crown", neck="Ainia Collar", ear1="Dedition Earring", ear2="Dignitary's Earring",
 		body="Merlinic Jubbah",	hands="Merlinic Dastanas", ring1="Chirich Ring +1", ring2="Chirich Ring +1",
 		back="Null shawl", waist="Oneiros Rope" ,legs="Perdition Slops", feet="Merlinic Crackows",
 		}
@@ -438,6 +438,7 @@ function init_gear_sets()
 	sets.Naegling = {main="Naegling"}
 	sets.Maxentius = {main="Maxentius"}
 	sets.Excalibur = {main='Excalibur'}
+	sets.Viti = {main='Vitiation Sword'}
 	sets.Gleti = {sub="Gleti's Knife"}
 	sets.Genmei = {sub="Genmei shield"}
 	sets.Ammurapi = {sub="Ammurapi shield"}
@@ -524,6 +525,8 @@ function job_state_change(stateField, newValue, oldValue)
 				elseif state.WeaponMode.value == 'Excalibur' then
 					equip(sets.Excalibur)
 					equip(sets.Gleti)
+				elseif state.WeaponMode.value == 'Vitiation Sword' then
+					equip(sets.Viti)
 				end
 				if state.CombatForm.value ~= 'DW' then
 					if state.WeaponskillMode.value == 'Acc' then
@@ -532,10 +535,11 @@ function job_state_change(stateField, newValue, oldValue)
 						equip(sets.Ammurapi)
 					end
 				end
+			disable('main','sub','range')	
 			elseif newValue =='Enspell1' then
 				enable('main','sub','range')
 			end			
-            disable('main','sub','range')
+            
         end
     end
 end
@@ -572,6 +576,8 @@ function customize_melee_set(meleeSet)
 	elseif state.WeaponMode.value == 'Excalibur' then
 		equip(sets.Excalibur)
 		equip(sets.Gleti)
+	elseif state.WeaponMode.value == 'Vitiation Sword' then
+		equip(sets.Viti)
 	end
 	if state.CombatForm.value ~= 'DW' then
 		if state.WeaponskillMode.value == 'Acc' then

@@ -297,7 +297,7 @@ function init_gear_sets()
 	sets.midcast.Phalanx = set_combine(sets.midcast['Enhancing Magic'], {
 		head=gear.PhalanxHeadChironic,
 		body=gear.PhalanxBodyChironic, hands=gear.PhalanxHandsChironic,
-		feet=gear.PhalanxFeetChironic})
+		legs=gear.PhalanxLegsChironic, feet=gear.PhalanxFeetChironic})
         
     sets.midcast.Stoneskin = set_combine(sets.midcast['Enhancing Magic'], {
         head="Telchine cap",neck ="Stone Gorget",
@@ -318,7 +318,7 @@ function init_gear_sets()
 	sets.midcast['Enfeebling Magic'] = {main="Daybreak", sub="Ammurapi shield", range="Nibiru Harp",
         head="Brioso Roundlet +3",neck="Moonbow whistle +1",ear1="Regal Earring",ear2="Dignitary's Earring",
         body="Brioso justaucorps +3",hands="Brioso cuffs +4",ring1="Stikini Ring +1",ring2="Kishar Ring",
-        back=gear.MAccCape,waist="Rumination sash",legs="Inyanga Shalwar +2",feet="Brioso Slippers +4"}
+        back=gear.MAccCape,waist="Rumination sash",legs=gear.MAccLegsChironic,feet="Brioso Slippers +4"}
 		
 	sets.midcast['Elemental Magic'] = {main="Daybreak", sub="Ammurapi shield", range="Nibiru Harp",
         head=none,neck="Sibyl Scarf",ear1="Regal Earring",ear2="Dignitary's Earring",
@@ -415,8 +415,8 @@ function init_gear_sets()
 		
 	sets.engaged.DW.Savage = {main="Naegling", sub="Centovente", range="Linos",
 		head="Bunzi's hat", neck="Bard's charm +2", left_ear="Eabani Earring", right_ear="Suppanomimi",
-		body="Ashera Harness", hands="Bunzi's gloves", left_ring="Lehko's Ring", right_ring="Moonlight Ring",
-		back=gear.BrdSTPCape, waist="Carrier's sash", legs="Nyame Flanchard", feet="Nyame Sollerets"}
+		body="Ashera Harness", hands="Bunzi's gloves", left_ring="Chirich Ring +1", right_ring="Chirich Ring +1",
+		back=gear.BrdSTPCape, waist="Peiste belt +1", legs="Nyame Flanchard", feet="Nyame Sollerets"}
 		
 	sets.engaged.Carn = {main="Carnwenhan",sub="Genmei shield",range="Linos",
 		head="Bunzi's hat", neck="Bard's charm +2", left_ear="Telos Earring", right_ear="Mache Earring +1",

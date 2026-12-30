@@ -31,11 +31,12 @@ end
 -- Setup vars that are user-dependent.  Can override this function in a sidecar file.
 function user_setup()
     state.OffenseMode:options('SB', 'Hybrid', 'Normal', 'Acc', 'Defense')
-    state.WeaponskillMode:options('Normal', 'SB', 'Acc')
+    state.WeaponskillMode:options('Normal', 'SB', 'Acc', 'Def')
     state.HybridMode:options('Normal', 'PDT', 'Counter')
     state.PhysicalDefenseMode:options('PDT', 'HP')
 	state.IdleMode:options('Normal', 'MDB')
 	state.Hoxne = M('Off', 'On')
+	state.ResistDeath = M('Off', 'On')
 
     update_combat_form()
     update_melee_groups()
@@ -62,8 +63,8 @@ function init_gear_sets()
 	include('Sef-Gear.lua')
     
 	sets.enmity = {head="Halitus helm", neck="Moonlight necklace", ear2="Cryptic earring", 
-		body="Emet harness +1", hands="Kurys gloves", ring1="Murky ring", ring2="Supershear ring",
-		feet="Ahosi leggings"}
+		body="Emet harness +1", hands="Kurys gloves", ring1="Eihwaz ring", ring2="Supershear ring",
+		waist="Goading belt",feet="Ahosi leggings"}
 	
     -- Precast sets to enhance JAs on use
     sets.precast.JA['Hundred Fists'] = {legs="Hesychast's Hose +3"}
@@ -121,14 +122,19 @@ function init_gear_sets()
     
 	sets.precast.WS = {ammo="Knobkierrie",
         head="Kendatsuba Jinpachi +1",neck="Fotia gorget",ear1="Sherida Earring",ear2="Moonshade Earring",
-        body="Mpaca's doublet",hands="Mpaca's Gloves",ring1="Gere Ring",ring2="Niqmaddu Ring",
+        body="Mpaca's doublet",hands="Mpaca's Gloves",ring1="Niqmaddu Ring",ring2="Gere Ring",
         back=gear.CapeDA,waist="Moonbow Belt +1",legs="Mpaca's hose",feet="Mpaca's boots"}
+		
+	sets.precast.WS.Def = {ammo="Knobkierrie",
+        head="Nyame Helm",neck="Fotia gorget",ear1="Sherida Earring",ear2="Moonshade Earring",
+        body="Nyame Mail",hands="Nyame gauntlets",ring1="Shadow Ring",ring2="Gere Ring",
+        back=gear.CapeDA,waist="Moonbow Belt +1",legs="Nyame flanchard",feet="Nyame sollerets"}
     
 	sets.precast.WSAcc = {}
 	
 	sets.precast.WS.SB = {ammo="Knobkierrie",
         head="Mpaca's cap",neck="Monk's Nodowa +2",ear1="Sherida Earring",ear2="Moonshade Earring",
-        body="Kendatsuba Samue +1",hands="Bhikku Gloves +3",ring1="Gere Ring",ring2="Niqmaddu Ring",
+        body="Kendatsuba Samue +1",hands="Bhikku Gloves +3",ring1="Niqmaddu Ring",ring2="Gere Ring",
         back=gear.CapeDA,waist="Moonbow Belt +1",legs="Mpaca's hose",feet="Mpaca's boots"}
     
 	sets.precast.WSMod = {ammo="Crepuscular pebble", neck="Monk's nodowa +2"}
@@ -223,6 +229,15 @@ function init_gear_sets()
     sets.precast.WS["Shijin Spiral"].SB = sets.precast.WS.SB
     sets.precast.WS["Dragon Kick"].SB = sets.precast.WS.SB
     sets.precast.WS["Tornado Kick"].SB = sets.precast.WS.SB
+	
+	sets.precast.WS["Raging Fists"].Def = sets.precast.WS.Def
+    sets.precast.WS["Howling Fist"].Def = sets.precast.WS.Def
+    sets.precast.WS["Asuran Fists"].Def = sets.precast.WS.Def
+    sets.precast.WS["Ascetic's Fury"].Def = sets.precast.WS.Def
+    sets.precast.WS["Victory Smite"].Def = sets.precast.WS.Def
+    sets.precast.WS["Shijin Spiral"].Def = sets.precast.WS.Def
+    sets.precast.WS["Dragon Kick"].Def = sets.precast.WS.Def
+    sets.precast.WS["Tornado Kick"].Def = sets.precast.WS.Def
 
 
 
@@ -412,7 +427,7 @@ function init_gear_sets()
 	sets.boost = {waist="Ask Sash"}
 	sets.hoxne = {ammo="Hoxne Ampulla"}
 	sets.footwork_kick_feet = {feet="Anchorite's Gaiters +4"}
-	
+	sets.death = {body="Samnuha coat", ring1="Shadow Ring", ring2="Eihwaz Ring"} 
 end
 
 -------------------------------------------------------------------------------------------------------------------
@@ -519,6 +534,12 @@ function job_update(cmdParams, eventArgs)
 		disable('range', 'ammo')
 	else
 		enable('range', 'ammo')
+	end
+	if state.ResistDeath.value == 'On' then
+		equip(sets.death)
+		disable('body', 'ring1', 'ring2')
+	else
+		enable('body', 'ring1', 'ring2')
 	end
 end
 

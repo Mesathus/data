@@ -121,6 +121,7 @@ function init_gear_sets()
 	
     sets.precast.WS['Resolution'] = set_combine(sets.precast.WS.Multi, {hands="Erilaz gauntlets +3", ring1="Sroda ring"})
     sets.precast.WS['Resolution'].Acc = set_combine(sets.precast.WS['Resolution'].Normal)
+	sets.precast.WS['Upheaval'] = set_combine(sets.precast.WS.Multi, {ring1="Sroda ring"})
     sets.precast.WS['Dimidiation'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Dimidiation'].Acc = set_combine(sets.precast.WS['Dimidiation'].Normal)
     sets.precast.WS['Herculean Slash'] = set_combine(sets.precast['Lunge'], {})
@@ -210,16 +211,16 @@ function init_gear_sets()
     }
 	--ainia collar
     
-	sets.engaged.TankMagic = {ammo="Staunch Tathlum +1",																--3
-		head="Nyame Helm",neck="Loricate Torque +1", left_ear="Sherida Earring",right_ear="Erilaz Earring +1",			--7, 6, 0, 0
-		body="Runeist coat +3",hands="Turms Mittens +1",left_ring="Moonlight Ring",right_ring="Moonlight Ring",			--0, 0, 5, 5
-		back="Moonlight Cape",waist="Engraved Belt", legs="Erilaz leg guards +3", feet="Erilaz greaves +3"}				--0, 0, 13, 11
+	sets.engaged.TankMagic = {ammo="Yamarang",																			--0
+		head="Nyame Helm",neck="Warder's charm +1", left_ear="Eabani Earring",right_ear="Erilaz Earring +1",			--7, 0, 0, 0
+		body="Nyame mail",hands="Turms Mittens +1",left_ring="Shadow Ring",right_ring="Murky Ring",						--9, 0, 0, 10
+		back=gear.CapeTank,waist="Null Belt", legs="Erilaz leg guards +3", feet="Erilaz greaves +3"}					--0, 0, 13, 11
 		-- 50 DT  Sworn hat
 		
 	sets.engaged.TankParry = {ammo="Staunch Tathlum +1",																--3
 		head="Nyame Helm",neck="Loricate Torque +1", left_ear="Odnowa Earring +1",right_ear="Eabani Earring",			--7, 6, 3, 0
 		body="Runeist coat +3",hands="Turms Mittens +1",left_ring="Murky Ring",right_ring="Moonlight Ring",				--0, 0, 10, 5
-		back="Moonlight Cape",waist="Engraved Belt", legs="Erilaz leg guards +3", feet="Turms Leggings +1"}				--0, 0, 13, 0
+		back=gear.CapeTank,waist="Engraved Belt", legs="Erilaz leg guards +3", feet="Turms Leggings +1"}				--0, 0, 13, 0
 		-- 47 DT  Sworn hat/body
 		
 	sets.engaged.Hybrid = {ammo="Seeth. Bomblet +1",

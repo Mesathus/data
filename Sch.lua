@@ -48,7 +48,7 @@ end
 function user_setup()
     state.OffenseMode:options('None', 'Normal')
     state.CastingMode:options('Resistant','Burst', 'Skillchain')
-    state.IdleMode:options('Normal', 'PDT','Vagary', 'Myrkr')
+    state.IdleMode:options('Normal', 'Refresh', 'PDT','Vagary', 'Myrkr')
 
 
     info.low_nukes = S{"Stone", "Water", "Aero", "Fire", "Blizzard", "Thunder"}
@@ -141,10 +141,10 @@ function init_gear_sets()
         body="Pinga tunic +1",hands="Academic's bracers +3",ring1="Prolix Ring",ring2="Kishar Ring",
         back="Fi Follet Cape +1",waist="Goading Belt",legs="Agwu's slops",feet="Pedagogy loafers +3"}
 
-    sets.midcast.Cure = {main="Grioavolr",sub="Enki strap",
+    sets.midcast.Cure = {main="Grioavolr",sub="Khonsu",ammo="Staunch tathlum +1",
         head="Kaykaus mitra +1",neck="Incanter's torque",ear1="Mendicant's earring",ear2="Regal earring",
-        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Defending ring", ring2="Gelatinous ring +1",
-        back="Aurist's cape +1",waist ="Luminary sash", legs="Kaykaus tights +1",feet="Kaykaus boots +1"}
+        body="Kaykaus Bliaut +1",hands="Kaykaus cuffs +1",ring1="Murky ring", ring2="Gelatinous ring +1",
+        back="Moonlight cape",waist ="Luminary sash", legs="Kaykaus tights +1",feet="Kaykaus boots +1"}
 
     sets.midcast.CureWithLightWeather = set_combine(sets.midcast.Cure, {main="Chatoyant Staff", waist="Hachirin-no-obi"})
 
@@ -163,7 +163,7 @@ function init_gear_sets()
 	sets.midcast.PhalanxSelf = set_combine(sets.midcast['Enhancing Magic'], {
 		head=gear.PhalanxHeadChironic,
 		body=gear.PhalanxBodyChironic, hands=gear.PhalanxHandsChironic,
-		gear.PhalanxFeetChironic})
+		legs=gear.PhalanxLegsChironic, feet=gear.PhalanxFeetChironic})
 		
 	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main="Musa",sub="Khonsu",head="Arbatel Bonnet +3", body="Telchine chasuble",back="Lugh's cape"})
 	
@@ -249,6 +249,8 @@ function init_gear_sets()
 		head="Welkin Crown", neck="Bathy choker +1", ear1="Dedition Earring", ear2="Dignitary's Earring",
 		body="Merlinic Jubbah",	hands="Merlinic Dastanas", ring1="Chirich Ring +1", ring2="Chirich Ring +1",
 		back=gear.CapeEnf, waist="Oneiros Rope" ,legs="Perdition Slops", feet="Merlinic Crackows"}
+		
+	sets.midcast['Elemental Magic'].Bumba = {}
 		
 	sets.midcast['Elemental Magic'].Helix = {main="Bunzi's rod",sub="Culminus",ammo="Ghastly tathlum +1",
         head="Arbatel bonnet +3",neck="Argute stole +2",ear1="Regal Earring",ear2="Malignance Earring",
@@ -341,6 +343,11 @@ function init_gear_sets()
         head="Befouled crown",neck="Argute stole +2",ear1="Etiolation Earring",ear2="Loquacious Earring",
         body="Arbatel gown +3",hands="Volte gloves",ring1="Sheltered Ring",ring2="Defending Ring",
         back="Moonlight cape",waist="Luminary sash",legs="Volte brais",feet="Herald's Gaiters"}
+		
+	sets.idle.Refresh = {main="Daybreak",sub="Genmei shield", ammo="Homiliary",
+        head="Befouled crown",neck="Loricate torque +1",ear1="Etiolation Earring",ear2="Loquacious Earring",
+        body="Arbatel gown +3",hands="Volte gloves",ring1="Sheltered Ring",ring2="Defending Ring",
+        back="Moonlight cape",waist="Carrier's sash",legs="Volte brais",feet="Nyame sollerets"}	
 
     sets.idle.PDT = {main="Contemplator +1",sub="Khonsu", ammo="Homiliary",								--0, 6, 0
 		--main="Daybreak",sub="Genmei shield",ammo="Homiliary",	

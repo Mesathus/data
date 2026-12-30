@@ -77,7 +77,8 @@ function init_gear_sets()
     sets.precast.FC = {ammo="Sapience orb",																		--2
         head="Amalric coif +1",neck="Voltsurge torque",ear1="Etiolation Earring",ear2="Loquacious Earring",		--11, 4, 1, 1
         body="Agwu's robe",hands="Volte gloves",ring1="Kishar Ring",ring2="Prolix Ring",						--8, 6, 4, 2
-        back="Fi follet Cape +1",waist="WEmbla sash",legs="Volte brais",feet="Amalric nails +1"}				--10, 5, 8, 6
+        back="Fi follet Cape +1",waist="Embla sash",legs="Volte brais",feet="Amalric nails +1"}				--10, 5, 8, 6
+		--
 
     sets.precast.FC['Enhancing Magic'] = set_combine(sets.precast.FC, {waist="Siegel Sash"})
 

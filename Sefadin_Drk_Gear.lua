@@ -122,7 +122,7 @@ function init_gear_sets()
         back="Niht Mantle",}
            
 	sets.midcast['Enfeebling Magic'] = {ammo="Pemphredo Tathlum",
-        head="Carmine Mask",
+        head="Carmine Mask +1",
         body="Carmine Scale Mail +1",
         hands="Leyline Gloves",
         legs="Eschite cuisses",
@@ -146,9 +146,9 @@ function init_gear_sets()
         waist="Eschan Stone",
         left_ear="Etiolation Earring",
         right_ear="Eabani Earring",
-        left_ring="Moonbeam Ring",
+        left_ring="Moonlight Ring",
         right_ring="Meridian Ring",
-        back="Moonbeam Cape",})
+        back="Moonlight Cape",})
 		
 	sets.midcast.Absorb = set_combine(sets.midcast['Dark Magic'], {
 		ammo="Pemphredo Tathlum",
@@ -166,7 +166,7 @@ function init_gear_sets()
         back="Chuparrosa Mantle",})
            
 	sets.midcast.Stun = set_combine(sets.midcast['Dark Magic'],{
-		head="Carmine Mask",
+		head="Carmine Mask +1",
         hands="Leyline Gloves",
         waist="Eschan Stone",
         legs="Eschite cuisses",
@@ -416,12 +416,12 @@ function init_gear_sets()
      sets.resting = {}
            
 	-- Swap to these on Moonshade using WS if at 3000 TP
-	sets.MaxTP = {ear1="Lugra Earring",ear2="Lugra Earring +1",}
-	sets.AccMaxTP = {ear1="Mache Earring +1",ear2="Telos Earring"}
-	sets.AccDayMaxTPWSEars = {ear1="Mache Earring +1",ear2="Telos Earring"}
-	sets.DayMaxTPWSEars = {ear1="Ishvara Earring",ear2="Brutal Earring",}
-	sets.AccDayWSEars = {ear1="Mache Earring +1",ear2="Telos Earring"}
-	sets.DayWSEars = {ear1="Brutal Earring",ear2="Moonshade Earring",}
+	sets.MaxTP = {ear1="Lugra Earring +1",ear2="Heathen's Earring +2",}
+	sets.AccMaxTP = {ear1="Mache Earring +1",ear2="Heathen's Earring +2"}
+	sets.AccDayMaxTPWSEars = {ear1="Mache Earring +1",ear2="Heathen's Earring +2"}
+	sets.DayMaxTPWSEars = {ear1="Ishvara Earring",ear2="Heathen's Earring +2",}
+	sets.AccDayWSEars = {ear1="Moonshade Earring",ear2="Heathen's Earring +2"}
+	sets.DayWSEars = {ear1="Moonshade Earring",ear2="Heathen's Earring +2",}
      
             -- Idle sets
            
@@ -434,9 +434,9 @@ function init_gear_sets()
         body="Sakpata's Breastplate",
         hands="Sakpata's Gauntlets",
         left_ring="Defending Ring",
-        right_ring="Moonbeam Ring",
-        back="Moonbeam Cape",
-        waist="Flume Belt",
+        right_ring="Moonlight Ring",
+        back="Moonlight Cape",
+        waist="Carrier's sash",
         legs="Carmine Cuisses +1",
         feet="Sakpata's Leggings"}
 	
@@ -447,11 +447,11 @@ function init_gear_sets()
         ear2="Eabani Earring",
 		head="Befouled Crown",
         body="Sakpata's Breastplate",
-        hands=OdysGlovesRefresh,
+        hands="Sakpata's Gauntlets",
         left_ring="Defending Ring",
-        right_ring="Moonbeam Ring",
-        back="Moonbeam Cape",
-        waist="Flume Belt",
+        right_ring="Moonlight Ring",
+        back="Moonlight Cape",
+        waist="Carrier's sash",
         legs="Carmine Cuisses +1",
         feet="Sakpata's Leggings"}
 		
@@ -465,7 +465,7 @@ function init_gear_sets()
         hands="Sakpata's Gauntlets",
         left_ring="Defending Ring",
         right_ring="Chirich Ring +1",
-        back="Moonbeam Cape",
+        back="Moonlight Cape",
         waist="Flume Belt",
         legs="Sakpata's Cuisses",
         feet="Sakpata's Leggings"}
@@ -483,9 +483,9 @@ function init_gear_sets()
         ear2="Eabani Earring",
         left_ring="Defending Ring",
         right_ring="Chirich Ring +1",
-        back="Moonbeam Cape"})
+        back="Moonlight Cape"})
 		
-	sets.idle.Reraise = set_combine(sets.idle, {head="Twilight Helm",body="Twilight Mail"})
+	sets.idle.Reraise = set_combine(sets.idle, {head="Twilight Helm",body="Crepuscular Mail"})
            
     -- Defense sets
 	sets.defense.PDT = {ammo="Staunch Tathlum +1",
@@ -500,9 +500,9 @@ function init_gear_sets()
         left_ear="Etiolation Earring",
         left_ring="Defending Ring",
         right_ring="Chirich Ring +1",
-        back="Moonbeam Cape"}
+        back="Moonlight Cape"}
 		
-	sets.defense.PDTReraise = set_combine(sets.defense.PDT, {head="Twilight Helm",body="Twilight Mail"})
+	sets.defense.PDTReraise = set_combine(sets.defense.PDT, {head="Twilight Helm",body="Crepuscular Mail"})
 
 	sets.defense.MDT = {ammo="Staunch Tathlum +1",
         head="Sakpata's Helm",
@@ -516,9 +516,9 @@ function init_gear_sets()
         left_ear="Etiolation Earring",
         left_ring="Defending Ring",
         right_ring="Chirich Ring +1",
-        back="Moonbeam Cape"}
+        back="Moonlight Cape"}
 		
-	sets.defense.MDTReraise = set_combine(sets.defense.MDT, {head="Twilight Helm",body="Twilight Mail"})
+	sets.defense.MDTReraise = set_combine(sets.defense.MDT, {head="Twilight Helm",body="Crepuscular Mail"})
 		
 	sets.defense.MEVA = {ammo="Staunch Tathlum +1",
         head="Sakpata's Helm",
@@ -532,7 +532,7 @@ function init_gear_sets()
         left_ear="Etiolation Earring",
         left_ring="Defending Ring",
         right_ring="Chirich Ring +1",
-        back="Moonbeam Cape"}
+        back="Moonlight Cape"}
      
 	sets.Kiting = {legs="Carmine Cuisses +1"}
 	--sets.passive.Reraise = {head="Twilight Helm",body="Twilight Mail"}
@@ -543,22 +543,24 @@ function init_gear_sets()
         waist="Gishdubar Sash", --10
         }
 	sets.buff.Sleep = {neck="Vim Torque +1"}
-	sets.buff['Dark Seal'] = {} --head="Fallen's Burgeonet +3"
+	sets.buff['Dark Seal'] = {head="Fallen's Burgeonet +3"}
      
 	-- Engaged sets
-	sets.engaged = {ammo="Ginsen",						-- 3 STP		
-        head="Flamma Zucchetto +2",			-- 6 STP			5 TA
-        hands="Flamma Manopolas +2",		-- 6 STP
-        legs=OdysLegs_STP,					--10 STP		2 DA
-        feet="Flamma Gambieras +2",			-- 6 STP 	
-        neck="Abyssal Bead Necklace +2",	-- 7 STP
-        body=ValMailSTP,					--11 (3 + 8) 	6 DA
-        waist="Ioskeha Belt +1",			--				9 DA
-        right_ear="Telos Earring", 			-- 5 STP			1 DA
-        left_ear="Cessance earring",		-- 3 STP			3 DA
-        left_ring="Flamma Ring",			-- 5 STP
-        right_ring="Niqmaddu Ring",			--				3 QA
-        back=Ankou_TP}
+	sets.engaged = {		
+        ammo="Coiste bodhar",
+        head="Sakpata's Helm",				--  7% DT
+        body="Sakpata's Breastplate",		-- 10% DT
+        hands="Sakpata's Gauntlets",		--  8% DT
+        legs="Sakpata's Cuisses",			--  9% DT
+        feet="Sakpata's Leggings",			--  6% DT
+        neck="Null loop",--"Abyssal Bead Necklace +2",	
+        waist="Sailfi Belt +1",
+        right_ear="Brutal Earring",
+        left_ear="Cessance Earring",
+        left_ring="Lehko habhoka's Ring",			-- 
+        right_ring="Niqmaddu Ring",			--	 
+        back="Null shawl"--Ankou_TP}
+		}
 		
     sets.engaged.Hybrid = {
         ammo="Coiste bodhar",
@@ -971,7 +973,7 @@ function init_gear_sets()
 	
 	sets.buff.Souleater = {}
 	sets.buff.Doom = set_combine(sets.buff.Doom, {})
-	sets.buff.Sleep = {neck="Berserker's Torque"}
+	sets.buff.Sleep = {neck="Vim Torque +1"}
 	sets.TreasureHunter = set_combine(sets.TreasureHunter, {})
 	
 	-- Weapons sets

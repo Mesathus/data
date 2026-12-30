@@ -66,6 +66,8 @@ function user_setup()
     update_combat_weapon()
     update_melee_groups()
     select_default_macro_book(WAR)
+	
+	send_command('bind !p input /item Panacea <me>')  --Alt + P
    
     -- Additional Binds
     --send_command('alias g510_m1g13 input /ws "Ukko\'s Fury" <t>;')

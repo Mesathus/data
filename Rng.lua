@@ -98,7 +98,7 @@ function init_gear_sets()
 	-- Weaponskill sets
 	-- Default set for any weaponskill that isn't any more specifically defined
 	sets.precast.WS = {
-		head="Orion beret +3",neck="Scout's gorget +2",ear1="Enervating earring",ear2="Moonshade Earring",	-- 0,7,4,0
+		head="Orion beret +3",neck="Scout's gorget +2",ear1="Amini earring +2",ear2="Moonshade Earring",	-- 0,7,0,0
 		body="Amini Caban +3",hands="Meghanada gloves +2",ring1="Ilabrat Ring",ring2="Regal Ring",			-- 0,0,5,0
 		back=gear.AgiWSDCape,waist="Fotia belt",legs="Arcadian braccae +3",feet="Amini Bottillons +3" }		-- 0,0,0,0
 
@@ -106,22 +106,21 @@ function init_gear_sets()
 		})
 		
 	sets.precast.WS['Coronach'] = set_combine(sets.precast.WS, {
-		ear1="Ishvara earring", ear2="Sherida earring",			--0,7,0,5
-		ring1="Epaminondas's Ring",			--0,0,-5,0
+		ear2="Sherida earring",										--0,7,0,5
+		ring1="Epaminondas's Ring",									--0,0,-5,0
 		feet="Amini Bottillons +3"})								--0,0,0,0
 		
 	sets.precast.WS['Namas Arrow'] = set_combine(sets.precast.WS, {
-		ear1="Ishvara earring", ear2="Sherida earring",
+		ear2="Sherida earring",
 		ring1="Epaminondas's Ring",
 		feet="Amini Bottillons +3"})
 	
 	sets.precast.WS['Last Stand'] = set_combine(sets.precast.WS, {
-		ear1 = "Ishvara earring", 													-- 0,7,0,0
 		body="Ikenga's vest", ring1="Dingir Ring", 									-- 11,0,0,0
 		feet="Amini Bottillons +3"})												-- 0,0,0,0
 	
 	sets.precast.WS["Jishnu's Radiance"] = set_combine(sets.precast.WS, {ammo="Chrono arrow",
-		head="Blistering sallet +1", ear1="Odr earring", ear2="Amini earring +1",
+		head="Blistering sallet +1", ear2="Odr earring",
 		hands="Mummu wrists +2", ring1="Mummu ring", ring2="Lehko Habhoka's ring",
 		legs="Amini bragues +3"})
 
@@ -136,7 +135,7 @@ function init_gear_sets()
 	sets.precast.WS['Wildfire'] = set_combine(sets.precast.WS['Trueflight'], {ear2="Crematio earring"})
 	
 	sets.precast.WS['Savage Blade'] = set_combine(sets.precast.WS, {ammo="Hauksbok arrow",
-		head="Nyame helm",neck="Scout's gorget +2",ear1="Sherida Earring",
+		head="Nyame helm",neck="Scout's gorget +2",ear1="Amini Earring +2",
 		body="Nyame mail", ring1="Epaminondas's Ring", ring2="Sroda Ring",
 		back=gear.StrWSDCape,waist="Kentarch belt +1", legs="Nyame Flanchard", feet="Nyame Sollerets"
 		})
@@ -182,7 +181,7 @@ function init_gear_sets()
 		waist="Kwahu Kachina belt +1"})
 		
 	sets.midcast.RA.Crit = {
-		head="Meghanada visor +2",neck="Scout's gorget +2",ear1="Odr earring",ear2="Amini Earring +1",          -- 0,0,5,3
+		head="Meghanada visor +2",neck="Scout's gorget +2",ear1="Odr earring",ear2="Amini Earring +2",          -- 0,0,5,3
 		body="Amini Caban +3",hands="Mummu wrists +2",ring1="Mummu Ring",ring2="Lehko Habhoka's ring",          -- 0,6,3,10
 		back=gear.MidshotCape,waist="Kwahu Kachina belt +1",legs="Amini bragues +3",feet="Arcadian socks +3"}   -- 0,5,6,8
 		-- 46% crit

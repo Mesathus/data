@@ -43,6 +43,7 @@ function user_setup()
     state.CastingMode:options('Normal', 'Resistant')
     state.IdleMode:options('Normal', 'PDT', 'Refresh', 'Aminon')
 	state.QDMode = M{'Damage', 'STP'}
+	state.WeaponMode = M{'Naegling', 'Rostam'}
 
     gear.RAbullet = "Chrono Bullet"
     gear.WSbullet = "Chrono Bullet"
@@ -65,6 +66,7 @@ function user_setup()
     send_command('bind !` input /ja "Bolter\'s Roll" <me>')
 	send_command('bind != gs c toggle LuzafRing')	--Alt + =
 	send_command('bind !p input /item Panacea <me>')  --Alt + P
+	send_command('bind f10 gs c cycle WeaponMode')
     update_combat_form()
 	select_default_macro_book()
 end
@@ -96,7 +98,7 @@ function init_gear_sets()
 	--sets.precast.JA['Fold'] = {hands="Lanun Gants +3"}
 
     
-    sets.precast.CorsairRoll = {
+    sets.precast.CorsairRoll = {main="Rostam",
 		head="Lanun Tricorne +3",neck="Regal Necklace",
 		body="Malignance tabard",hands="Chasseur's Gants +3",ring2="Defending Ring",
 		back=gear.CorMeleeCape,waist="Flume belt",legs="Desultor tassets",feet="Malignance boots"}
@@ -210,6 +212,10 @@ function init_gear_sets()
         
     -- Specific spells
     sets.midcast.Utsusemi = set_combine(sets.midcast.FastRecast)
+	
+	sets.midcast.Phalanx = {head=gear.PhalanxHeadTaeon, 
+		body=gear.PhalanxBodyTaeon, hands=gear.PhalanxHandsTaeon, 
+		legs=gear.PhalanxLegsTaeon, feet=gear.PhalanxFeetTaeon}
 
     sets.midcast.CorsairShot = {ammo=gear.QDbullet,
         head="Nyame helm",
@@ -350,6 +356,10 @@ function init_gear_sets()
 	sets.engaged.Hybrid = set_combine(sets.engaged.Acc, {head="Malignance chapeau", 
 		body="Malignance tabard", hands="Malignance gloves", 
 		legs="Malignance tights", feet="Malignance boots"})
+		
+	sets.engaged.SB = set_combine(sets.engaged.Hybrid, {
+		ring1="Chirich Ring +1", ring2="Chirich Ring +1", 
+		})
 
     sets.engaged.DW = {ammo=gear.RAbullet,
         head="Adhemar Bonnet +1",
@@ -389,6 +399,8 @@ function init_gear_sets()
 		})
 
 	sets.buff['Weather'] = {waist="Hachirin-no-obi"}
+	sets.Naegling = {main="Naegling"}
+	sets.Rostam = {main="Rostam"}
     
 end
 
@@ -520,6 +532,15 @@ function display_current_job_state(eventArgs)
     add_to_chat(122, msg)
 
     eventArgs.handled = true
+end
+
+function customize_melee_set(meleeSet)
+	if state.WeaponMode.value == 'Naegling' then
+		meleeSet = set_combine(meleeSet, sets.Naegling)
+	elseif state.WeaponMode.value == 'Rostam' then
+		meleeSet = set_combine(meleeSet, sets.Rostam)	
+	end
+	return meleeSet
 end
 
 

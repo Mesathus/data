@@ -17,7 +17,7 @@ end
 
 -- Setup vars that are user-dependent.  Can override this function in a sidecar file.
 function user_setup()
-    state.OffenseMode:options('None', 'Normal', 'Acc')
+    state.OffenseMode:options('None', 'Normal', 'Acc', 'SB')
     state.CastingMode:options('Normal', 'Resistant', 'Burst', 'OA')
 	state.WeaponskillMode:options('Normal', 'Acc')
     state.IdleMode:options('Normal', 'PDT', 'DD', 'Aminon')
@@ -115,7 +115,7 @@ function init_gear_sets()
         body="Nyame mail",hands="Nyame Gauntlets",ring1="Epaminondas's Ring",ring2="Metamorph ring +1",
         back="Aurist's cape +1",waist="Fotia belt",legs="Nyame flanchard",feet="Nyame sollerets"}
 		
-	sets.precast.WS['Black Halo'].Acc = {}
+	sets.precast.WS['Black Halo'].Acc = set_combine(sets.precast.WS['Black Halo'], {head="Azimuth hood +3", neck = "Null loop", hands="Azimuth gloves +3"})
 		
 	sets.precast.WS['Judgment'] = {
         head="Nyame helm",neck="Republican Platinum Medal",ear1="Regal earring",ear2="Moonshade earring",
@@ -410,6 +410,8 @@ function init_gear_sets()
         back="Null shawl",waist="Null belt",legs="Nyame Flanchard", feet="Nyame Sollerets"}
 		
 	sets.engaged.Acc = set_combine(sets.engaged, {hands = "Azimuth gloves +3", legs = "Azimuth tights +3"})
+	
+	sets.engaged.SB = set_combine(sets.engaged, {ear2="Dignitary's earring", ring1="Chirich ring +1", ring2="Chirich ring +1", waist="Peiste belt +1"})
 		
 	sets.Idris = {main="Idris"}	
 	sets.Maxentius = {main="Maxentius"}
